@@ -127,7 +127,8 @@
                     body: JSON.stringify({
                         name: this.name.value,
                         email: this.email.value,
-                        message: this.message.value
+                        message: this.message.value,
+                        turnstileToken: (this.querySelector('[name="cf-turnstile-response"]') || {}).value || ''
                     })
                 });
                 if (res.ok) {
@@ -136,6 +137,7 @@
                 }
                 status.style.color = '#e74c3c';
                 status.textContent = t.error;
+                if (window.turnstile) window.turnstile.reset();
             } catch {
                 status.style.color = '#e74c3c';
                 status.textContent = t.error;

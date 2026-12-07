@@ -3,6 +3,7 @@ import { env } from 'cloudflare:workers';
 import { Resend } from 'resend';
 import { trackServerError, buildErrorConfig } from '@/lib/errors/tracker-server';
 import { WEBINAR, INVESTOR_TYPES, INTERESTS, TICKET_SIZES, TIMELINES } from '@/lib/webinar';
+import { verifyTurnstile } from '@/lib/turnstile';
 
 // Minimal D1 surface we use; avoids pulling in @cloudflare/workers-types.
 interface D1Like {
@@ -52,6 +53,15 @@ export const POST: APIRoute = async ({ request }) => {
   if (clean(data.website, 200)) {
     await trackServerError('FORM-HONEY-001', null, { fieldValue: clean(data.website, 50) }, errorConfig);
     return json(200, { success: true, registrationUrl: null });
+  }
+
+  const turnstileSecret = (env as unknown as { TURNSTILE_SECRET_KEY?: string }).TURNSTILE_SECRET_KEY;
+  if (turnstileSecret) {
+    const ok = await verifyTurnstile(data.turnstileToken, turnstileSecret, request.headers.get('cf-connecting-ip'));
+    if (!ok) {
+      await trackServerError('TURN-VERIFY-001', null, { formId: FORM_ID, errorCodes: 'siteverify_rejected' }, errorConfig);
+      return json(403, { error: 'Security check failed, please try again' });
+    }
   }
 
   const name = clean(data.name, 200);

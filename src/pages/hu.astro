@@ -8,6 +8,7 @@ import StickyBar from '../components/StickyBar.astro';
 import Footer from '../components/Footer.astro';
 import MobileCTA from '../components/MobileCTA.astro';
 import MainScripts from '../components/MainScripts.astro';
+import Turnstile from '../components/Turnstile.astro';
 import logoWhite from '../assets/logo-white.svg';
 import budapestHero from '../assets/budapest1.webp';
 import mariaFascetti from '../assets/maria-fascetti.webp';
@@ -418,6 +419,7 @@ const structuredData = [
                     <input id="contact-email" type="email" name="email" placeholder="Az Ön Email Címe" autocomplete="email" required>
                     <label for="contact-message" class="sr-only">Üzenete</label>
                     <textarea id="contact-message" name="message" placeholder="Üzenete" required></textarea>
+                    <Turnstile />
                     <button type="submit">Küldés</button>
                     <p id="contactStatus" role="status" aria-live="polite" style="margin-top:12px;font-size:14px;"></p>
                 </form>

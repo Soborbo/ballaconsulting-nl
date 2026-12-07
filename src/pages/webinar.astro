@@ -8,6 +8,7 @@ import Footer from '../components/Footer.astro';
 import logoWhite from '../assets/logo-white.svg';
 import mariaBalla from '../assets/maria-balla.webp';
 import { WEBINAR, INVESTOR_TYPES, INTERESTS, TICKET_SIZES, TIMELINES } from '../lib/webinar';
+import Turnstile from '../components/Turnstile.astro';
 
 const when = WEBINAR.timeLabel ? `${WEBINAR.dateLabel} · ${WEBINAR.timeLabel}` : `${WEBINAR.dateLabel} · time to be confirmed`;
 const description = `${WEBINAR.title}: a closed-door online session for family offices, institutional and private investors considering Hungary. ${WEBINAR.dateLabel}.`;
@@ -140,6 +141,7 @@ const structuredData = [
                     <label class="wf-check wf-consent"><input type="checkbox" name="privacy" required> <span>I agree that Balla Consulting processes my details to handle this request, as described in the <a href="/privacy" target="_blank">privacy policy</a>. *</span></label>
                     <label class="wf-check wf-consent"><input type="checkbox" name="marketing"> <span>Invite me to future Investor Briefings.</span></label>
 
+                    <Turnstile theme="dark" />
                     <button type="submit">Request my seat</button>
                     <p id="webinarStatus" class="wf-status" role="status" aria-live="polite"></p>
                 </form>
@@ -283,6 +285,7 @@ if (form) {
                     privacy: privacy.checked,
                     marketing: (form.querySelector('input[name="marketing"]') as HTMLInputElement).checked,
                     website: val('website'),
+                    turnstileToken: (form.querySelector('[name="cf-turnstile-response"]') as HTMLInputElement | null)?.value || '',
                     source,
                 }),
             });
@@ -303,6 +306,7 @@ if (form) {
                 return;
             }
             status.textContent = body.error || 'Something went wrong. Please try again.';
+            (window as unknown as { turnstile?: { reset(): void } }).turnstile?.reset();
         } catch {
             status.textContent = 'Something went wrong. Please try again.';
         }

@@ -10,6 +10,18 @@ database_name = "ballaconsulting-webinar"
 database_id = "7e29e631-590d-4158-8825-e95f0a2239ea"
 migrations_dir = "migrations"
 
+# Per-IP rate limit for /api/error-report (src/lib/errors/error-report.ts)
+[[kv_namespaces]]
+binding = "RATE_LIMIT_KV"
+id = "285a265305f341a9a62ea57bb4315d1c"
+
+# Error tracker (src/lib/errors/tracker-server.ts). Secrets, not here (public repo):
+#   RESEND_API_KEY, ERROR_EMAIL_TO (CRITICAL alert recipient), TURNSTILE_SECRET_KEY
+[vars]
+PUBLIC_SITE_ID = "ballaconsulting-nl"
+ENVIRONMENT = "production"
+ERROR_ALERT_FROM = "Balla Consulting Alerts <noreply@ballaconsulting.com>"
+
 [assets]
 directory = "dist/client"
 html_handling = "drop-trailing-slash"

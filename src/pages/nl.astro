@@ -8,6 +8,7 @@ import StickyBar from '../components/StickyBar.astro';
 import Footer from '../components/Footer.astro';
 import MobileCTA from '../components/MobileCTA.astro';
 import MainScripts from '../components/MainScripts.astro';
+import Turnstile from '../components/Turnstile.astro';
 import logoWhite from '../assets/logo-white.svg';
 import budapestHero from '../assets/budapest1.webp';
 import mariaBalla from '../assets/maria-balla.webp';
@@ -605,6 +606,7 @@ const structuredData = [
                         </div>
                         <label for="contact-message" class="sr-only">Uw bericht</label>
                         <textarea id="contact-message" name="message" placeholder="Uw bericht" required></textarea>
+                        <Turnstile theme="light" />
                         <div class="contact-form-btn">
                             <button type="submit">Versturen</button>
                         </div>

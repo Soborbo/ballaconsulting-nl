@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { env } from 'cloudflare:workers';
 import { Resend } from 'resend';
 import { trackServerError, buildErrorConfig } from '@/lib/errors/tracker-server';
+import { verifyTurnstile } from '@/lib/turnstile';
 
 const ALLOWED_ORIGINS = new Set([
   'https://ballaconsulting.com',
@@ -59,6 +60,15 @@ export const POST: APIRoute = async ({ request }) => {
 
   if (!data || typeof data !== 'object') {
     return json(400, { error: 'Invalid payload' });
+  }
+
+  const turnstileSecret = (env as unknown as { TURNSTILE_SECRET_KEY?: string }).TURNSTILE_SECRET_KEY;
+  if (turnstileSecret) {
+    const ok = await verifyTurnstile((data as Record<string, unknown>).turnstileToken, turnstileSecret, request.headers.get('cf-connecting-ip'));
+    if (!ok) {
+      await trackServerError('TURN-VERIFY-001', null, { formId: FORM_ID, errorCodes: 'siteverify_rejected' }, errorConfig);
+      return json(403, { error: 'Security check failed, please try again' });
+    }
   }
 
   const { name, email, message } = data as Record<string, unknown>;
