@@ -3,6 +3,13 @@ name = "ballaconsulting-nl"
 compatibility_date = "2025-04-01"
 compatibility_flags = ["nodejs_compat"]
 
+# Webinar seat requests (EU jurisdiction). Schema: migrations/
+[[d1_databases]]
+binding = "DB"
+database_name = "ballaconsulting-webinar"
+database_id = "7e29e631-590d-4158-8825-e95f0a2239ea"
+migrations_dir = "migrations"
+
 [assets]
 directory = "dist/client"
 html_handling = "drop-trailing-slash"

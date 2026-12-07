@@ -15,6 +15,7 @@ import dsc8696 from '../assets/DSC_8696.webp';
 import dsc8540 from '../assets/DSC_8540.webp';
 import ytThumb from '../assets/yt-thumb.webp';
 import cityBudapest from '../assets/city-budapest.webp';
+import { WEBINAR } from '../lib/webinar';
 
 const structuredData = [
   JSON.stringify({
@@ -82,6 +83,7 @@ const structuredData = [
             <a href="#services">Diensten</a>
             <a href="#fees">Tarieven</a>
             <a href="/guide-nl">Gids</a>
+            <a href="/webinar">Investor Briefing</a>
             <a href="#private-list">Investeringsmogelijkheden</a>
             <a href="#contact">Contact</a>
         </div>
@@ -105,6 +107,20 @@ const structuredData = [
         </a>
     </div>
 </section>
+
+<!-- ===== WEBINAR INVITATION ===== -->
+{WEBINAR.open && (
+<section class="webinar-strip" aria-label="Uitnodiging webinar">
+    <div class="container webinar-strip-inner">
+        <div>
+            <p class="webinar-strip-label">Aankomend online evenement &middot; {WEBINAR.dateLabel}</p>
+            <p class="webinar-strip-title">{WEBINAR.title}</p>
+            <p class="webinar-strip-sub">Besloten sessie voor family offices, institutionele en particuliere beleggers (Engelstalig)</p>
+        </div>
+        <a href="/webinar" class="hero-cta-btn">Vraag uw plaats aan</a>
+    </div>
+</section>
+)}
 
 <!-- ===== INVESTOR CHALLENGE & SOLUTION ===== -->
 <section class="challenge-section" id="challenge">

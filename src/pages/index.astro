@@ -15,6 +15,7 @@ import dsc8696 from '../assets/DSC_8696.webp';
 import dsc8540 from '../assets/DSC_8540.webp';
 import ytThumb from '../assets/yt-thumb.webp';
 import cityBudapest from '../assets/city-budapest.webp';
+import { WEBINAR } from '../lib/webinar';
 
 const structuredData = [
   JSON.stringify({
@@ -78,6 +79,7 @@ const structuredData = [
             <a href="#services">Services</a>
             <a href="#fees">Fee Structure</a>
             <a href="/guide">Guide</a>
+            <a href="/webinar">Investor Briefing</a>
             <a href="#private-list">Access to Private Deals</a>
             <a href="#contact">Contact</a>
         </div>
@@ -101,6 +103,20 @@ const structuredData = [
         </a>
     </div>
 </section>
+
+<!-- ===== WEBINAR INVITATION ===== -->
+{WEBINAR.open && (
+<section class="webinar-strip" aria-label="Webinar invitation">
+    <div class="container webinar-strip-inner">
+        <div>
+            <p class="webinar-strip-label">Upcoming online event &middot; {WEBINAR.dateLabel}</p>
+            <p class="webinar-strip-title">{WEBINAR.title}</p>
+            <p class="webinar-strip-sub">Closed-door session for family offices, institutional and private investors</p>
+        </div>
+        <a href="/webinar" class="hero-cta-btn">Request your seat</a>
+    </div>
+</section>
+)}
 
 <!-- ===== INVESTOR CHALLENGE & SOLUTION ===== -->
 <section class="challenge-section" id="challenge">
