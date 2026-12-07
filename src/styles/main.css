@@ -603,6 +603,13 @@ section { padding: 100px 0; }
     letter-spacing: 1px;
     text-transform: uppercase;
 }
+.team-member .member-associate {
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    margin: -2px 0 6px;
+}
 .team-member .member-bio {
     text-transform: none;
     letter-spacing: 0;
@@ -731,6 +738,12 @@ section { padding: 100px 0; }
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
+}
+.fees-footnote {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 15px;
+    color: var(--slate);
 }
 .fee-card.fee-card-full {
     grid-column: 1 / -1;
