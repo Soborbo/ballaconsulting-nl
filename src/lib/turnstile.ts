@@ -4,7 +4,7 @@
  * honeypot + origin check). Once the secret is set, every form submission
  * must carry a valid token.
  */
-export const TURNSTILE_SITE_KEY = '';
+export const TURNSTILE_SITE_KEY = '0x4AAAAAAGUHr4eZyJVcHozz';
 
 export async function verifyTurnstile(
   token: unknown,
