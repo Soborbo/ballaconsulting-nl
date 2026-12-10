@@ -393,41 +393,6 @@ section { padding: 100px 0; }
 }
 
 /* ===== INVESTOR CHALLENGE / SOLUTION ===== */
-.webinar-strip {
-    background: var(--navy);
-    border-top: 1px solid rgba(197,160,89,0.35);
-    border-bottom: 1px solid rgba(197,160,89,0.35);
-    padding: 28px 0;
-}
-.webinar-strip-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-}
-.webinar-strip-label {
-    color: var(--gold);
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    margin: 0;
-}
-.webinar-strip-title {
-    color: var(--white);
-    font-size: 24px;
-    font-weight: 700;
-    margin: 2px 0;
-}
-.webinar-strip-sub {
-    color: rgba(255,255,255,0.7);
-    font-size: 15px;
-    margin: 0;
-}
-.webinar-strip .hero-cta-btn { flex-shrink: 0; margin: 0; }
-@media (max-width: 768px) {
-    .webinar-strip-inner { flex-direction: column; align-items: flex-start; }
-}
 .challenge-section {
     background: var(--mist);
 }

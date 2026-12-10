@@ -16,7 +16,6 @@ import dsc8696 from '../assets/DSC_8696.webp';
 import dsc8540 from '../assets/DSC_8540.webp';
 import ytThumb from '../assets/yt-thumb.webp';
 import cityBudapest from '../assets/city-budapest.webp';
-import { WEBINAR } from '../lib/webinar';
 
 const structuredData = [
   JSON.stringify({
@@ -84,7 +83,6 @@ const structuredData = [
             <a href="#services">Diensten</a>
             <a href="#fees">Tarieven</a>
             <a href="/guide-nl">Gids</a>
-            <a href="/webinar">Investor Briefing</a>
             <a href="#private-list">Investeringsmogelijkheden</a>
             <a href="#contact">Contact</a>
         </div>
@@ -109,19 +107,6 @@ const structuredData = [
     </div>
 </section>
 
-<!-- ===== WEBINAR INVITATION ===== -->
-{WEBINAR.open && (
-<section class="webinar-strip" aria-label="Uitnodiging webinar">
-    <div class="container webinar-strip-inner">
-        <div>
-            <p class="webinar-strip-label">Aankomend online evenement &middot; {WEBINAR.dateLabel}</p>
-            <p class="webinar-strip-title">{WEBINAR.title}</p>
-            <p class="webinar-strip-sub">Besloten sessie voor family offices, institutionele en particuliere beleggers (Engelstalig)</p>
-        </div>
-        <a href="/webinar" class="hero-cta-btn">Vraag uw plaats aan</a>
-    </div>
-</section>
-)}
 
 <!-- ===== INVESTOR CHALLENGE & SOLUTION ===== -->
 <section class="challenge-section" id="challenge">
@@ -316,18 +301,9 @@ const structuredData = [
                 </div>
                 <div class="fee-card-body">
                     <div class="fee-item">
-                        <p class="fee-label">Succesvergoeding</p>
-                        <p class="fee-value">2,0% van de aankoopprijs</p>
+                        <p class="fee-label">Aankoopvergoeding</p>
+                        <p class="fee-value">2,5% van de aankoopprijs</p>
                         <p class="fee-note">Verschuldigd bij succesvolle afronding van de aankoop.</p>
-                    </div>
-                    <div class="fee-item">
-                        <p class="fee-label">Minimumvergoeding</p>
-                        <p class="fee-value">&euro;3.000</p>
-                    </div>
-                    <div class="fee-item">
-                        <p class="fee-label">Opdracht</p>
-                        <p class="fee-value">Getekende overeenkomst</p>
-                        <p class="fee-note">De zoektocht naar objecten start na ondertekening van de opdrachtovereenkomst.</p>
                     </div>
                     <h4 style="margin-top: 16px;">Inclusief:</h4>
                     <ul style="list-style:none; margin-top: 8px;">
@@ -336,7 +312,7 @@ const structuredData = [
                         <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Prijsonderhandeling en contractcontrole</li>
                         <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Afronding van de aankoop en overdracht</li>
                     </ul>
-                    <p class="fee-note" style="margin-top:14px;"><strong>Niet inbegrepen:</strong> juridische kosten, btw, wettelijke notaris- en overheidskosten en eventuele beëdigde vertalingen.</p>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Niet inbegrepen:</strong> juridische kosten (afzonderlijk gefactureerd door de advocaat), btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig).</p>
                 </div>
                 <a href="#contact" class="fee-cta">Neem contact op</a>
             </div>
@@ -350,8 +326,8 @@ const structuredData = [
                 <div class="fee-card-body">
                     <div class="fee-item">
                         <p class="fee-label">Aankoopvergoeding</p>
-                        <p class="fee-value">Gelijk aan Aankoopbegeleiding</p>
-                        <p class="fee-note">2,0% succesvergoeding (min. &euro;3.000)</p>
+                        <p class="fee-value">2,5% van de aankoopprijs</p>
+                        <p class="fee-note">Gelijk aan Aankoopbegeleiding.</p>
                     </div>
                     <div class="fee-item">
                         <p class="fee-label">Projectmanagementvergoeding</p>
@@ -368,7 +344,7 @@ const structuredData = [
                         <p class="fee-value">15% van de jaarhuur</p>
                         <p class="fee-note">Eenmalige vergoeding.</p>
                     </div>
-                    <p class="fee-note" style="margin-top:14px;"><strong>Niet inbegrepen:</strong> juridische kosten, btw en wettelijke notaris- en overheidskosten.</p>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Niet inbegrepen:</strong> juridische kosten (afzonderlijk gefactureerd door de advocaat), btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig).</p>
                 </div>
                 <a href="#contact" class="fee-cta">Neem contact op</a>
             </div>
@@ -377,13 +353,12 @@ const structuredData = [
             <div class="fee-card">
                 <div class="fee-card-header">
                     <h3>Markttoetreding Hongarije (Kft) &mdash; tweetalige service</h3>
-                    <p>Voor internationale investeerders die een fiscaal efficiënte EU-vennootschapsstructuur opzetten, met volledige Engels&ndash;Hongaarse ondersteuning.</p>
+                    <p>Voor internationale investeerders die een Hongaarse vennootschap (Kft) oprichten, met volledige Engels&ndash;Hongaarse ondersteuning.</p>
                 </div>
                 <div class="fee-card-body">
                     <div class="fee-item">
                         <p class="fee-label">Vaste prijs</p>
                         <p class="fee-value">&euro;1.200</p>
-                        <p class="fee-note">Exclusief btw, beëdigde vertalingen van buitenlandse vennootschapsdocumenten en wettelijke notaris- en overheidskosten.</p>
                     </div>
                     <h4 style="margin-top: 16px;">Inclusief:</h4>
                     <ul style="list-style:none; margin-top: 8px;">
@@ -394,7 +369,8 @@ const structuredData = [
                         <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Introductie bij een zakelijke bank</li>
                         <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Begeleiding bij het vestigingsadres</li>
                     </ul>
-                    <p class="fee-note" style="margin-top:14px;">Uitgevoerd door onze partner-advocaat, die rechtstreeks factureert.</p>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Niet inbegrepen:</strong> btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig).</p>
+                    <p class="fee-note" style="margin-top:8px;">Uitgevoerd door onze partner-advocaat, die rechtstreeks factureert.</p>
                 </div>
                 <a href="#contact" class="fee-cta">Neem contact op</a>
             </div>
@@ -403,7 +379,7 @@ const structuredData = [
             <div class="fee-card fee-card-full" style="border: 2px dashed var(--gold); background: linear-gradient(135deg, rgba(197,160,89,0.04), rgba(10,25,47,0.06)); box-shadow: 0 4px 20px rgba(197,160,89,0.1);">
                 <div class="fee-card-header" style="background: transparent; border-bottom: 1px solid rgba(197,160,89,0.2);">
                     <h3 style="color: var(--navy); font-size: 26px;">Op maat</h3>
-                    <p style="color: var(--text); font-size: 16px;">Voor complexe grensoverschrijdende investeringen, portefeuilles met meerdere activa en groene projecten.</p>
+                    <p style="color: var(--text); font-size: 16px;">Voor complexe investeringen, portefeuilles met meerdere activa en groene projecten.</p>
                 </div>
                 <div class="fee-card-body" style="display:flex; align-items:center; justify-content:center; min-height: 150px;">
                     <p style="color: var(--text); text-align:center; font-size: 17px; line-height:1.8;">Een oplossing op maat, geoffreerd na een eerste kennismakingsgesprek.<br><span style="color:var(--gold); font-weight:700; font-size:14px; letter-spacing:1px; text-transform:uppercase; margin-top:10px; display:inline-block;">Vertel ons wat u nodig heeft — wij maken het mogelijk.</span></p>
@@ -712,7 +688,7 @@ const structuredData = [
 
             <div class="faq-item">
                 <div class="faq-question">Hoe worden de diensten in rekening gebracht? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Bij aankopen rekenen wij een succesvergoeding van 2% van de aankoopprijs, met een minimum van &euro;3.000, uitsluitend verschuldigd bij succesvolle afronding. Juridische kosten, btw en wettelijke notaris- en overheidskosten zijn niet inbegrepen. De oprichting van een vennootschap wordt uitgevoerd door onze partner-advocaat en geprijsd naar omvang en structuur van de vennootschap. Alle vergoedingen worden schriftelijk vastgelegd voordat het werk begint.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Bij aankopen rekenen wij een succesvergoeding van 2,5% van de aankoopprijs, uitsluitend verschuldigd bij succesvolle afronding. Juridische kosten (afzonderlijk gefactureerd door de advocaat), btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig) zijn niet inbegrepen. De oprichting van een vennootschap wordt uitgevoerd door onze partner-advocaat tegen een vaste prijs van &euro;1.200, die rechtstreeks factureert. Alle vergoedingen worden schriftelijk vastgelegd in een getekende opdrachtovereenkomst voordat het werk begint.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Waarom niet rechtstreeks naar de verkoper gaan? <span class="faq-toggle">+</span></div>
