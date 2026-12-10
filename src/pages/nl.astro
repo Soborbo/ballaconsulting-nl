@@ -8,6 +8,7 @@ import StickyBar from '../components/StickyBar.astro';
 import Footer from '../components/Footer.astro';
 import MobileCTA from '../components/MobileCTA.astro';
 import MainScripts from '../components/MainScripts.astro';
+import Turnstile from '../components/Turnstile.astro';
 import logoWhite from '../assets/logo-white.svg';
 import budapestHero from '../assets/budapest1.webp';
 import mariaBalla from '../assets/maria-balla.webp';
@@ -23,7 +24,7 @@ const structuredData = [
     "name": "Balla Consulting",
     "url": "https://ballaconsulting.com",
     "logo": "https://ballaconsulting.com/logo-white.svg",
-    "description": "Kijk verder dan Nederland en investeer in Hongarije. Balla Consulting biedt een sleutelklare investerings-infrastructuur, vastgoed sourcing, renovatiebeheer en bedrijfsoprichting.",
+    "description": "Kijk verder dan Nederland en investeer in Hongarije. Balla Consulting biedt off-market reële activa, gescreende groene projecten, projectmanagement en bedrijfsoprichting.",
     "email": "maria.balla@ballaconsulting.com",
     "telephone": "+31618445121",
     "address": {"@type": "PostalAddress", "addressLocality": "Amstelveen", "addressCountry": "NL"},
@@ -35,7 +36,7 @@ const structuredData = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Balla Consulting – Uw Weg naar Groei",
-    "description": "Kijk verder dan Nederland en investeer in Hongarije. Sleutelklare investerings-infrastructuur, vastgoed sourcing, renovatiebeheer en bedrijfsoprichting.",
+    "description": "Kijk verder dan Nederland en investeer in Hongarije. Off-market reële activa, gescreende groene projecten, projectmanagement en bedrijfsoprichting.",
     "url": "https://ballaconsulting.com/nl",
     "inLanguage": "nl",
     "publisher": {"@type": "Organization", "name": "Balla Consulting"}
@@ -45,9 +46,9 @@ const structuredData = [
 
 <BaseLayout
   title="Balla Consulting – Uw Weg naar Groei"
-  description="Kijk verder dan Nederland en investeer in Hongarije. Balla Consulting biedt een sleutelklare investerings-infrastructuur, vastgoed sourcing, renovatiebeheer en bedrijfsoprichting."
+  description="Kijk verder dan Nederland en investeer in Hongarije. Balla Consulting biedt off-market reële activa, gescreende groene projecten, projectmanagement en bedrijfsoprichting."
   ogTitle="Balla Consulting – Uw Weg naar Groei"
-  ogDescription="Kijk verder dan Nederland en investeer in Hongarije. Sleutelklare investerings-infrastructuur, vastgoed sourcing, renovatiebeheer en bedrijfsoprichting."
+  ogDescription="Kijk verder dan Nederland en investeer in Hongarije. Off-market reële activa, gescreende groene projecten, projectmanagement en bedrijfsoprichting."
   ogImage="https://ballaconsulting.com/assets/og-nl.jpg"
   ogUrl="https://ballaconsulting.com/nl"
   ogType="website"
@@ -97,7 +98,7 @@ const structuredData = [
             <p class="hero-tagline">Investeer in <strong>Hongarije</strong> met vertrouwen</p>
             <h1>Maximaliseer uw rendement<br><span>Beperk uw risico</span></h1>
             <div class="hero-divider"></div>
-            <p style="font-size:16px;">Ondergewaardeerd vastgoed &middot; Strategisch investeren in Hongarije</p>
+            <p style="font-size:16px;">Off-market reële activa &middot; Groene projecten &middot; Markttoetreding</p>
             <a href="#schedule" class="hero-cta-btn" style="margin-top:35px;">Plan een kosteloos kennismakingsgesprek</a>
         </div>
         <a href="#challenge" class="hero-scroll-arrow" aria-label="Scroll down">
@@ -105,6 +106,7 @@ const structuredData = [
         </a>
     </div>
 </section>
+
 
 <!-- ===== INVESTOR CHALLENGE & SOLUTION ===== -->
 <section class="challenge-section" id="challenge">
@@ -115,12 +117,13 @@ const structuredData = [
             <div class="challenge-box">
                 <h3><span class="icon-dot"></span> De uitdaging voor investeerders</h3>
                 <p>De Nederlandse markt is voor beleggers momenteel uitdagend. Aanvangsrendementen staan onder druk en strenge huurbescherming kan ertoe leiden dat vastgoed voor langere tijd minder liquide blijft.</p>
-                <p>Hongarije biedt daarentegen solide groeiperspectieven en een meer liquide markt. Tegelijkertijd is de toetredingsdrempel hoger. Complexe regelgeving, een competitieve vastgoedmarkt en de taalbarrière maken het voor veel investeerders lastig om de eerste stap te zetten.</p>
+                <p>Hongarije biedt daarentegen solide groeiperspectieven en een meer liquide markt. Tegelijkertijd is de toetredingsdrempel hoger. Complexe regelgeving, een competitieve markt en de taalbarrière maken het voor veel investeerders lastig om de eerste stap te zetten.</p>
             </div>
             <div class="challenge-box">
                 <h3><span class="icon-dot" style="background:var(--gold)"></span> Onze oplossing</h3>
                 <p>Wij bieden een gestructureerde en geïntegreerde aanpak voor uw investering.</p>
-                <p>Van het selecteren van ondergewaardeerde woningen of bedrijfsmatig vastgoed, het voeren van onderhandelingen tot het begeleiden van renovaties en het opzetten van een passende vennootschapsstructuur — Balla Consulting regisseert het volledige traject.</p>
+                <p>Van het selecteren van ondergewaardeerde woningen of bedrijfsmatige activa, het voeren van onderhandelingen tot het begeleiden van projecten en het opzetten van een passende vennootschapsstructuur — Balla Consulting regisseert het volledige traject.</p>
+                <p>Naast de aankoop van inkomstengenererende reële activa als kernactiviteit zetten wij ons lokale netwerk in om gescreende groene projecten en kansen in duurzame infrastructuur te vinden&mdash;en brengen wij internationaal kapitaal samen met kansrijke ontwikkelingen die liquiditeit of een strategische partner zoeken.</p>
                 <p class="highlight">U behoudt de eigendom. Wij bewaken de uitvoering.</p>
             </div>
         </div>
@@ -131,7 +134,7 @@ const structuredData = [
 <section class="about-section" id="about">
     <div class="container">
         <h2 class="section-title">Over ons</h2>
-        <p class="section-subtitle">Uw partner in Hongaarse vastgoed- en bedrijfsinvesteringen</p>
+        <p class="section-subtitle">Uw partner voor investeringen in Hongarije</p>
         <div class="about-layout">
             <div class="about-photo">
                 <Image src={mariaBalla} alt="Maria Balla – Balla Consulting" widths={[400, 600, 800]} sizes="(max-width: 768px) 100vw, 400px" loading="lazy" />
@@ -139,27 +142,29 @@ const structuredData = [
                 <p class="photo-role">Chief Advisor</p>
             </div>
             <div class="about-text">
-                <p>Ik ben Maria Balla, geboren in Hongarije en sinds 2018 woonachtig in Amsterdam. Met Balla Consulting begeleid ik ondernemers en particulieren die actief willen worden in Hongarije.</p>
-                <p>In de afgelopen jaren heb ik voor cliënten vastgoed in Hongarije aangekocht en renovaties begeleid, van eerste bezichtiging tot verhuur. Ik ken de markt van binnenuit en weet waar de aandachtspunten liggen — juridisch, praktisch en financieel. Het gaat daarbij niet alleen om het vinden van een goed object, maar om het zorgvuldig uitvoeren van het hele project.</p>
-                <p>Mijn loopbaan heeft mij in vijf landen gebracht — Zwitserland, het Verenigd Koninkrijk, Oostenrijk, Nederland en Hongarije — binnen zowel private banking als internationale bedrijfsvoering. Daardoor begrijp ik hoe het is om in een nieuwe omgeving zaken te doen. U wilt duidelijkheid, betrouwbaarheid en iemand ter plaatse die meedenkt en vooruitkijkt.</p>
-                <p>Die rol neem ik graag op mij. Of het nu gaat om het selecteren van passend vastgoed in Hongarije of het oprichten van een fiscaal geoptimaliseerde Kft, ik zorg dat het project overzichtelijk verloopt en dat u weet waar u aan toe bent.</p>
-                <p>Voor mij draait het om betrokkenheid en zorgvuldigheid. Geen snelle transacties, maar duurzame keuzes.</p>
-                <p>Wilt u bespreken wat in uw situatie mogelijk is? Dan maken wij graag kennis.</p>
+                <p>Ik ben Maria Balla, geboren in Hongarije, sinds 2018 woonachtig in Amsterdam en oprichter van Balla Consulting. Samen met mijn team adviseer ik family offices, instellingen, particuliere investeerders en ondernemers die kapitaal willen inzetten in Hongarije via inkomstengenererende reële activa, gescreende groene projecten en bedrijfsoprichting.</p>
+                <p>Doordat ik internationaal woon en werk, weet ik goed hoe institutionele investeerders kansen beoordelen. In veel volwassen West-Europese markten hebben investeerders te maken met dalende rendementen, stijgende aankoopkosten, beperkte groei en weinig operationele flexibiliteit. Hongarije biedt binnen de Europese Unie een aantrekkelijk alternatief: toegankelijke instapprijzen, een sterker groeipotentieel en flexibelere commerciële en huurstructuren.</p>
+                <p>Ik begeleid cliënten gedurende de volledige levenscyclus van hun investering in reële activa: van het vinden van residentiële, commerciële en hospitality-objecten en groene energieprojecten tot projectmanagement, due diligence, prijsonderhandelingen en de dagelijkse exploitatie, met nauw lokaal toezicht.</p>
+                <p>Via ons partnernetwerk kunnen wij ook adviseren over fiscaal efficiënte structuren, mits deze goed aansluiten op uw internationale investeringsstrategie.</p>
+                <p>Wij bieden persoonlijke begeleiding in elke fase, zodat u zich met helderheid en vertrouwen op de Hongaarse markt kunt bewegen.</p>
+                <p>U behoudt de eigendom.<br>Wij zorgen voor lokaal toezicht, transparantie en een hoogwaardige uitvoering.</p>
+                <p>Overweegt u te investeren in Hongarije? Dan ga ik graag vrijblijvend en vertrouwelijk met u in gesprek.</p>
                 <p class="about-signature">Maria Balla</p>
             </div>
         </div>
         <div class="team-grid">
             <div class="team-member">
                 <div class="member-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="20"/><line x1="4" y1="5" x2="20" y2="5"/><path d="M4 5L2 13c0 1.7 1.3 3 3 3s3-1.3 3-3L6 5"/><path d="M18 5l2 8c0 1.7-1.3 3-3 3s-3-1.3-3-3l2-8"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="10" y1="22" x2="14" y2="22"/></svg></div>
-                <h4>Dr. Judit Márton</h4>
+                <h4>Dr. Zoltán Pankotai</h4>
+                <p class="member-associate">&amp; medewerker: Diána Szekeres</p>
                 <p>Juridisch adviseur en advocaat</p>
-                <p class="member-bio">Met meer dan 20 jaar ervaring is Dr. Judit Márton gespecialiseerd in vastgoedrecht en bedrijfsoprichting. Zij ondersteunt internationale investeerders bij het uitbreiden van hun vastgoedbezit en hun zakelijke aanwezigheid in Hongarije.</p>
+                <p class="member-bio">Met meer dan 30 jaar ervaring is Dr. Zoltán Pankotai gespecialiseerd in de verwerving van activa, transactierecht en bedrijfsoprichting. Hij ondersteunt internationale investeerders bij het uitbreiden van hun portefeuille en hun zakelijke aanwezigheid in Hongarije.</p>
             </div>
             <div class="team-member">
                 <div class="member-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
                 <h4>Csaba Gidró</h4>
-                <p>Renovatieadviseur</p>
-                <p class="member-bio">Csaba Gidró beschikt over meer dan 15 jaar ervaring in vastgoedrenovatie en begeleidt projecten van planning tot oplevering. Hij zorgt voor een soepel verloop en hoogwaardige resultaten voor onze klanten.</p>
+                <p>Technisch adviseur &amp; projectadviseur</p>
+                <p class="member-bio">Met meer dan 15 jaar ervaring in de bouw en technische projectuitvoering begeleidt Csaba Gidró projecten van planning tot oplevering. Met een netwerk van gescreende lokale aannemers en specialisten zorgt hij voor een soepel verloop, kostenbeheersing en kwaliteit.</p>
             </div>
         </div>
     </div>
@@ -169,10 +174,10 @@ const structuredData = [
 <section class="services-section" id="services">
     <div class="container">
         <h2 class="section-title">Diensten</h2>
-        <p class="section-subtitle">Vastgoedbegeleiding en ondernemingsstructuur</p>
+        <p class="section-subtitle">Voor investeringen in reële activa en zakelijke expansie</p>
         <div class="services-columns">
             <div class="service-column">
-                <h3>Vastgoedbegeleiding in Hongarije</h3>
+                <h3>Inkomstengenererende reële activa in Hongarije</h3>
                 <div class="service-item">
                     <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
                     <div>
@@ -188,7 +193,8 @@ const structuredData = [
                 <div class="service-item">
                     <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
                     <div>
-                        <h4>Coördinatie van renovaties</h4>
+                        <h4>Projectmanagement</h4>
+                        <p>Toezicht op verbeteringen en projectoplevering voor een optimaal rendement</p>
                     </div>
                 </div>
                 <div class="service-item">
@@ -235,47 +241,47 @@ const structuredData = [
                 <p class="challenge-label">De uitdaging</p>
                 <p>Openbare aanbiedingen zijn vaak scherp geprijsd en sterk concurrerend.</p>
                 <p class="solution-label">Oplossing</p>
-                <p>Wij werken niet uitsluitend via openbare vastgoedportalen, maar benutten ons lokale netwerk om toegang te krijgen tot transacties buiten het brede aanbod. Hierdoor ontstaat toegang tot investeringsmogelijkheden met daadwerkelijk waardepotentieel.</p>
+                <p>Wij werken niet uitsluitend via openbare portalen, maar benutten ons lokale netwerk om toegang te krijgen tot transacties buiten het brede aanbod. Hierdoor ontstaat toegang tot investeringsmogelijkheden met daadwerkelijk waardepotentieel.</p>
             </div>
             <div class="solve-card">
-                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5l9-7 9 7"/><path d="M5 9.5v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M2 21c2-1 4-1.5 6-1.5s4 1 6 1.5 4 .5 6-.5"/><path d="M9 14h6v4.5H9z"/></svg></div>
-                <h3>Toegang tot een flexibele huurmarkt</h3>
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+                <h3>Gescreende groene investeringen</h3>
                 <p class="challenge-label">De uitdaging</p>
-                <p>De Nederlandse vastgoedmarkt wordt gekenmerkt door strenge huurbescherming, langdurige contractvormen en gereguleerde huurprijzen, wat de flexibiliteit en het rendement voor beleggers kan beperken.</p>
+                <p>Investeerders die groene activa zoeken in Centraal-Europa stuiten vaak op een beperkt lokaal netwerk, complexe regelgeving en een gebrek aan transparante dealflow.</p>
                 <p class="solution-label">Oplossing</p>
-                <p>Wij begeleiden u naar een markt waarin eigendom en contractuele afspraken beter in balans zijn. In Hongarije worden huurprijzen bepaald door de markt en zijn tijdelijke contracten juridisch afdwingbaar, waardoor uw vastgoed liquide en rendabel blijft.</p>
-            </div>
-            <div class="solve-card">
-                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
-                <h3>Ruimte voor groei</h3>
-                <p class="challenge-label">De uitdaging</p>
-                <p>In volwassen markten zoals Nederland zijn vastgoedprijzen vaak al op een hoog niveau, waardoor verdere waardegroei beperkt kan zijn.</p>
-                <p class="solution-label">Oplossing</p>
-                <p>Wij richten ons op markten zoals Hongarije, waar instapprijzen nog toegankelijk zijn en ruimte bestaat voor structurele waardegroei.</p>
+                <p>Wij vinden off-market groene projecten in Hongarije die een kapitaalinjectie of strategische herstructurering nodig hebben, en coördineren het volledige traject: sourcing, prijsonderhandeling, juridische due diligence en structurering.</p>
             </div>
             <div class="solve-card">
                 <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
                 <h3>Juridische zekerheid</h3>
                 <p class="challenge-label">De uitdaging</p>
-                <p>Een buitenlandse juridische omgeving kan complex en onoverzichtelijk zijn.</p>
+                <p>Een buitenlands rechtssysteem kan riskant, onoverzichtelijk en tijdrovend aanvoelen.</p>
                 <p class="solution-label">Oplossing</p>
-                <p>Balla Consulting werkt volgens een zorgvuldige en gestructureerde aanpak. In samenwerking met gespecialiseerde vastgoedadvocaten worden alle documenten gecontroleerd, zodat uw eigendom juridisch correct en veilig wordt overgedragen.</p>
-            </div>
-            <div class="solve-card">
-                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M14.7 10.3a1 1 0 0 0 0 1.4l.6.6a1 1 0 0 0 1.4 0l1.3-1.3a3 3 0 0 1-4-4l1.3 1.3z"/></svg></div>
-                <h3>Renovatie onder regie</h3>
-                <p class="challenge-label">De uitdaging</p>
-                <p>Het op afstand aansturen van een renovatie brengt risico's en vertraging met zich mee.</p>
-                <p class="solution-label">Oplossing</p>
-                <p>Wij treden op als lokale projectmanager. Wij selecteren en begeleiden aannemers, bewaken planning en budget en zorgen voor een gecontroleerde uitvoering. Zo wordt vastgoed met potentie ontwikkeld tot een kwalitatief en rendabel object.</p>
+                <p>Onze &ldquo;Compliance First&rdquo;-standaard beschermt uw belangen in elke fase. Gespecialiseerde advocaten controleren ieder document, contract en iedere vergunning, zodat uw eigendom is gewaarborgd en elke investering volledig voldoet aan Hongaars en Europees recht.</p>
             </div>
             <div class="solve-card">
                 <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></div>
                 <h3>Fiscaal voordeel</h3>
                 <p class="challenge-label">De uitdaging</p>
-                <p>In delen van West-Europa kunnen hogere belastingtarieven de winstmarges van internationaal actieve bedrijven beperken.</p>
+                <p>Hogere belastingtarieven in delen van West-Europa kunnen de winstmarges van grensoverschrijdende investeringen drukken.</p>
                 <p class="solution-label">Oplossing</p>
-                <p>Wij helpen u inzicht te krijgen in de mogelijke voordelen van het Hongaarse vennootschapsbelastingtarief van 9%, waar van toepassing, en wij verzorgen de oprichting en naleving—zodat u zich kunt richten op groei.</p>
+                <p>Wij adviseren over de voordelen van het Hongaarse vennootschapsbelastingstelsel, waar van toepassing, en ondersteunen bij de oprichting en compliance, zodat u zich kunt richten op groei.</p>
+            </div>
+            <div class="solve-card">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M14.7 10.3a1 1 0 0 0 0 1.4l.6.6a1 1 0 0 0 1.4 0l1.3-1.3a3 3 0 0 1-4-4l1.3 1.3z"/></svg></div>
+                <h3>Projectmanagement van begin tot eind</h3>
+                <p class="challenge-label">De uitdaging</p>
+                <p>Een project op afstand aansturen brengt risico's en vertraging met zich mee.</p>
+                <p class="solution-label">Oplossing</p>
+                <p>Als uw lokale projectmanager screenen wij aannemers, regelen wij vergunningen, bewaken wij de planning en sturen wij op budget en kwaliteit. Zo maken wij van onderpresterende activa inkomstengenererende investeringen.</p>
+            </div>
+            <div class="solve-card">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5l9-7 9 7"/><path d="M5 9.5v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M2 21c2-1 4-1.5 6-1.5s4 1 6 1.5 4 .5 6-.5"/><path d="M9 14h6v4.5H9z"/></svg></div>
+                <h3>Flexibele huurstructuren</h3>
+                <p class="challenge-label">De uitdaging</p>
+                <p>Strenge huurbescherming, huurregulering en starre contracten beperken in veel EU-markten de zeggenschap en het rendement van investeerders.</p>
+                <p class="solution-label">Oplossing</p>
+                <p>Hongarije biedt beschermde eigendomsrechten, marktconforme huren en volledig afdwingbare huurovereenkomsten voor bepaalde tijd voor residentiële, commerciële en hospitality-objecten. Dat ondersteunt zowel liquiditeit als winstgevendheid op lange termijn.</p>
             </div>
         </div>
     </div>
@@ -291,57 +297,54 @@ const structuredData = [
             <div class="fee-card">
                 <div class="fee-card-header">
                     <h3>Aankoopbegeleiding</h3>
-                    <p>Voor investeerders die een veilige aankoop wensen en het beheer zelf uitvoeren.</p>
-                </div>
-                <div class="fee-card-body">
-                    <div class="fee-item">
-                        <p class="fee-label">Startvergoeding</p>
-                        <p class="fee-value">&euro;950</p>
-                        <p class="fee-note">Voor aanvang van het traject vragen wij een startvergoeding. Deze dekt het initiële onderzoek, selectie en eerste beoordelingen ter plaatse.</p>
-                    </div>
-                    <div class="fee-item">
-                        <p class="fee-label">Succesvergoeding</p>
-                        <p class="fee-value">2,0% van de aankoopprijs</p>
-                        <p class="fee-note">Bij succesvolle aankoop rekenen wij een succesvergoeding van 2,0%. De startvergoeding van &euro;950 wordt hiermee verrekend.</p>
-                    </div>
-                    <div class="fee-item">
-                        <p class="fee-label">Minimum</p>
-                        <p class="fee-value">&euro;3.000</p>
-                        <p class="fee-note">(Exclusief btw en wettelijke kosten zoals notaris en overdrachtsbelasting)</p>
-                    </div>
-                    <h4 style="margin-top: 16px;">Inclusief:</h4>
-                    <ul style="list-style:none; margin-top: 8px;">
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Selectie van geschikte objecten</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Juridische controle en juridische begeleiding</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Onderhandeling en contractcontrole</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Begeleiding bij overdracht en sleuteloverdracht</li>
-                    </ul>
-                </div>
-                <a href="#contact" class="fee-cta">Neem contact op</a>
-            </div>
-
-            <!-- Aankoop + Renovatie -->
-            <div class="fee-card">
-                <div class="fee-card-header">
-                    <h3>Aankoop + Renovatie</h3>
-                    <p>Voor investeerders die een instapklaar object wensen, gereed voor verhuur.</p>
+                    <p>Voor investeerders die een veilige aankoop wensen en het object zelf beheren.</p>
                 </div>
                 <div class="fee-card-body">
                     <div class="fee-item">
                         <p class="fee-label">Aankoopvergoeding</p>
-                        <p class="fee-value">Gelijk aan Aankoopbegeleiding</p>
-                        <p class="fee-note">&euro;950 startvergoeding + 2,0% succesvergoeding (min. &euro;3.000)</p>
+                        <p class="fee-value">2,5% van de aankoopprijs</p>
+                        <p class="fee-note">Verschuldigd bij succesvolle afronding van de aankoop.</p>
+                    </div>
+                    <h4 style="margin-top: 16px;">Inclusief:</h4>
+                    <ul style="list-style:none; margin-top: 8px;">
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Off-market sourcing van objecten</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Due diligence en coördinatie van het juridische werk</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Prijsonderhandeling en contractcontrole</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Afronding van de aankoop en overdracht</li>
+                    </ul>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Niet inbegrepen:</strong> juridische kosten (afzonderlijk gefactureerd door de advocaat), btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig).</p>
+                </div>
+                <a href="#contact" class="fee-cta">Neem contact op</a>
+            </div>
+
+            <!-- Value-Add -->
+            <div class="fee-card">
+                <div class="fee-card-header">
+                    <h3>Aankoop + Waardecreatie</h3>
+                    <p>Voor investeerders die een object willen ontvangen dat direct inkomsten genereert.</p>
+                </div>
+                <div class="fee-card-body">
+                    <div class="fee-item">
+                        <p class="fee-label">Aankoopvergoeding</p>
+                        <p class="fee-value">2,5% van de aankoopprijs</p>
+                        <p class="fee-note">Gelijk aan Aankoopbegeleiding.</p>
                     </div>
                     <div class="fee-item">
-                        <p class="fee-label">Renovatiebegeleiding</p>
-                        <p class="fee-value">15% van het totale renovatiebudget</p>
-                        <p class="fee-note">5% bij start van de renovatie &middot; 5% halverwege het project &middot; 5% bij oplevering</p>
+                        <p class="fee-label">Projectmanagementvergoeding</p>
+                        <p class="fee-value">15% van het projectbudget</p>
+                        <p class="fee-note">5% bij de start &middot; 5% halverwege &middot; 5% bij oplevering</p>
                     </div>
                     <div class="fee-item">
-                        <p class="fee-label">Vastgoedbeheer</p>
-                        <p class="fee-value">10% van de bruto maandelijkse huurinkomsten</p>
+                        <p class="fee-label">Asset management</p>
+                        <p class="fee-value">12% van de maandelijkse huurinkomsten</p>
                         <p class="fee-note">Onderhoud, reparaties en kosten van derden worden afzonderlijk doorbelast.</p>
                     </div>
+                    <div class="fee-item">
+                        <p class="fee-label">Verhuurservice</p>
+                        <p class="fee-value">15% van de jaarhuur</p>
+                        <p class="fee-note">Eenmalige vergoeding.</p>
+                    </div>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Niet inbegrepen:</strong> juridische kosten (afzonderlijk gefactureerd door de advocaat), btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig).</p>
                 </div>
                 <a href="#contact" class="fee-cta">Neem contact op</a>
             </div>
@@ -349,22 +352,25 @@ const structuredData = [
             <!-- Oprichting Hongaarse Kft -->
             <div class="fee-card">
                 <div class="fee-card-header">
-                    <h3>Oprichting Hongaarse Kft</h3>
-                    <p>Voor ondernemers die een vennootschap in Hongarije willen opzetten binnen een fiscaal gunstig kader.</p>
+                    <h3>Markttoetreding Hongarije (Kft) &mdash; tweetalige service</h3>
+                    <p>Voor internationale investeerders die een Hongaarse vennootschap (Kft) oprichten, met volledige Engels&ndash;Hongaarse ondersteuning.</p>
                 </div>
                 <div class="fee-card-body">
                     <div class="fee-item">
                         <p class="fee-label">Vaste prijs</p>
-                        <p class="fee-value">&euro;1.850</p>
-                        <p class="fee-note">(Exclusief btw en wettelijke kosten)</p>
+                        <p class="fee-value">&euro;1.200</p>
                     </div>
                     <h4 style="margin-top: 16px;">Inclusief:</h4>
                     <ul style="list-style:none; margin-top: 8px;">
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Oprichting van de Kft (vergelijkbaar met een B.V.)</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Registratie bij belastingdienst en Kamer van Koophandel</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Introductie bij bankrelatie</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Begeleiding bij vestigingsadres</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Tweetalige coördinatie van begin tot eind (Engels &amp; Hongaars)</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Tweetalige oprichtingsakte (Hongaars &amp; Engels) en inschrijving bij de rechtbank</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Optionele Engelstalige registratie in het handelsregister</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Registratie bij belastingdienst, btw en Kamer van Koophandel</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Introductie bij een zakelijke bank</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Begeleiding bij het vestigingsadres</li>
                     </ul>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Niet inbegrepen:</strong> btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig).</p>
+                    <p class="fee-note" style="margin-top:8px;">Uitgevoerd door onze partner-advocaat, die rechtstreeks factureert.</p>
                 </div>
                 <a href="#contact" class="fee-cta">Neem contact op</a>
             </div>
@@ -373,14 +379,15 @@ const structuredData = [
             <div class="fee-card fee-card-full" style="border: 2px dashed var(--gold); background: linear-gradient(135deg, rgba(197,160,89,0.04), rgba(10,25,47,0.06)); box-shadow: 0 4px 20px rgba(197,160,89,0.1);">
                 <div class="fee-card-header" style="background: transparent; border-bottom: 1px solid rgba(197,160,89,0.2);">
                     <h3 style="color: var(--navy); font-size: 26px;">Op maat</h3>
-                    <p style="color: var(--text); font-size: 16px;">Heeft u specifieke wensen? Wij bespreken graag uw situatie.</p>
+                    <p style="color: var(--text); font-size: 16px;">Voor complexe investeringen, portefeuilles met meerdere activa en groene projecten.</p>
                 </div>
                 <div class="fee-card-body" style="display:flex; align-items:center; justify-content:center; min-height: 150px;">
-                    <p style="color: var(--text); text-align:center; font-size: 17px; line-height:1.8;">Wij bieden maatwerkoplossingen voor complexe grensoverschrijdende investeringen en meervoudige vastgoedportefeuilles.<br><span style="color:var(--gold); font-weight:700; font-size:14px; letter-spacing:1px; text-transform:uppercase; margin-top:10px; display:inline-block;">Vertel ons wat u nodig heeft — wij maken het mogelijk.</span></p>
+                    <p style="color: var(--text); text-align:center; font-size: 17px; line-height:1.8;">Een oplossing op maat, geoffreerd na een eerste kennismakingsgesprek.<br><span style="color:var(--gold); font-weight:700; font-size:14px; letter-spacing:1px; text-transform:uppercase; margin-top:10px; display:inline-block;">Vertel ons wat u nodig heeft — wij maken het mogelijk.</span></p>
                 </div>
                 <a href="#contact" class="fee-cta" style="background: var(--gold); color: var(--navy); font-size: 14px; padding: 14px 36px;">Neem contact op</a>
             </div>
         </div>
+        <p class="fees-footnote">Alle diensten starten na ondertekening van een opdrachtovereenkomst waarin de reikwijdte, vergoedingen en voorwaarden zijn vastgelegd.</p>
     </div>
 </section>
 
@@ -426,7 +433,7 @@ const structuredData = [
                     <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
                     <h3>Verantwoordelijkheid</h3>
                     <ul>
-                        <li><strong>Persoonlijke investeringsstrategie:</strong> Uw doelstellingen vormen het uitgangspunt. Wij luisteren eerst en vertalen dit vervolgens naar een gestructureerde aanpak — zowel voor vastgoed als voor vennootschapsstructuren.</li>
+                        <li><strong>Persoonlijke investeringsstrategie:</strong> Uw doelstellingen vormen het uitgangspunt. Wij luisteren eerst en vertalen dit vervolgens naar een gestructureerde aanpak — zowel voor investeringen in reële activa als voor vennootschapsstructuren.</li>
                         <li><strong>Actief toezicht:</strong> Wij behandelen uw investering met dezelfde zorgvuldigheid als onze eigen middelen. Iedere stap wordt transparant en binnen de geldende wet- en regelgeving uitgevoerd.</li>
                     </ul>
                 </div>
@@ -491,6 +498,7 @@ const structuredData = [
 
             <h3>4. De renovatie: toezicht en kwaliteit</h3>
             <p>Wij hebben drie aannemers geselecteerd op basis van eerdere samenwerking en gecontroleerde referenties. De renovatie werd geen standaardopknapbeurt. Wij hebben materialen zorgvuldig geselecteerd en samengewerkt met gespecialiseerde vakmensen.</p>
+            <p><strong>Energie-efficiëntie en waardeverhoging:</strong> Als onderdeel van de renovatie hebben wij de energie-efficiëntie van het appartement verbeterd, volgens onze hoge duurzaamheidsnormen. Ondersteund door transparant projectmanagement verlaagt deze aanpak de exploitatiekosten en ontstaat een duurzaam toplocatie-object dat voldoet aan moderne Europese normen.</p>
 
             <h3>Het resultaat</h3>
             <p>Het project is opgeleverd met een hoog afwerkingsniveau, conform de wensen van de cliënt.</p>
@@ -518,7 +526,7 @@ const structuredData = [
                 <ul>
                     <li>Beste steden om te wonen en te investeren</li>
                     <li>Belastingvoordelen en verblijfsopties</li>
-                    <li>Het aankoopproces van vastgoed stap voor stap</li>
+                    <li>Het aankoopproces stap voor stap</li>
                     <li>Regels voor buitenlandse kopers en due diligence</li>
                     <li>Kostenoverzicht en doorlooptijden</li>
                 </ul>
@@ -574,6 +582,7 @@ const structuredData = [
                         </div>
                         <label for="contact-message" class="sr-only">Uw bericht</label>
                         <textarea id="contact-message" name="message" placeholder="Uw bericht" required></textarea>
+                        <Turnstile theme="light" />
                         <div class="contact-form-btn">
                             <button type="submit">Versturen</button>
                         </div>
@@ -601,43 +610,43 @@ const structuredData = [
         <p class="section-subtitle">Alles wat u moet weten voor uw investering</p>
 
         <div class="faq-category">
-            <h3>Vastgoedinvestering &amp; Aankoop</h3>
+            <h3>Investering &amp; Aankoop</h3>
 
             <div class="faq-item">
-                <div class="faq-question">Waarom investeren in Hongarije in plaats van in Nederland? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">De Nederlandse markt kent momenteel relatief lage aanvangsrendementen (circa 3–4%) en een toenemende fiscale en regulatoire druk, waaronder de Box 3-heffing. Hongarije/Boedapest biedt daarentegen een stabiel juridisch kader binnen de Europese Unie, gecombineerd met hogere instaprendementen (6% of meer) en solide groeipotentieel.</div></div>
+                <div class="faq-question">Waarom investeren in Hongarije? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Hongarije is een EU-lidstaat met lagere instapprijzen dan de volwassen West-Europese markten en een sterker groeipotentieel. Boedapest kent een sterke huurvraag en afdwingbare huurovereenkomsten voor bepaalde tijd voor residentiële, commerciële en hospitality-objecten. In het hele land zoeken duurzame en hernieuwbare-energieprojecten kapitaal en strategische partners.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Is het veilig voor een buitenlandse investeerder om vastgoed in Hongarije te kopen? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Ja. Het Hongaarse kadaster is een volledig digitaal en centraal systeem, vergelijkbaar met het Nederlandse Kadaster. Eigendomsrechten zijn juridisch vastgelegd en beschermd binnen het EU-recht. Wij voeren altijd een volledige eigendoms- en titelcontrole uit voordat een bod wordt uitgebracht.</div></div>
+                <div class="faq-question">Is het veilig voor een buitenlandse investeerder om activa in Hongarije te verwerven? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Ja. Eigendom is beschermd onder EU-recht en het Hongaarse kadaster is digitaal en centraal georganiseerd. Vóór ieder bod coördineren wij een volledige juridische controle: de eigendomstitel bij onroerend goed, en de vennootschap, vergunningen en contracten bij projectvennootschappen.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Wat betekent "off-market" aankoop? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Veel kwalitatief hoogwaardige objecten worden niet openbaar aangeboden via vastgoedportalen. Wij verwerven objecten via gemeentelijke trajecten, executieveilingen en ons eigen netwerk. Hierdoor krijgen onze cliënten toegang tot transacties tegen reële marktwaarde, vaak onder de openbare vraagprijs.</div></div>
+                <div class="faq-question">Wat betekent &ldquo;off-market&rdquo; sourcing? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Wij vinden kansen via ons lokale netwerk. Bij onroerend goed gaat het om gemeentelijke aanbestedingen, executieveilingen en ons eigen netwerk. Bij groene projecten spreken wij rechtstreeks met ontwikkelaars en eigenaren die liquiditeit, een strategische partner of een koper zoeken.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Kan ik als particulier kopen of is een vennootschap nodig? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">EU-burgers kunnen zonder beperkingen residentieel vastgoed in Hongarije kopen als privépersoon. Bij meerdere objecten of wanneer fiscale optimalisatie gewenst is, adviseren wij per situatie welke structuur het meest passend is.</div></div>
+                <div class="faq-question">Kan ik als particulier investeren of heb ik een vennootschap nodig? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">EU-burgers kunnen zonder beperkingen residentieel vastgoed kopen. Kopers van buiten de EU vragen een vergunning aan, wat meestal enkele weken duurt. Voor commercieel vastgoed, hospitality, grotere vastgoedinvesteringen en groene investeringen is het vaak efficiënter om de activa via een Hongaarse Kft aan te houden. De juiste structuur hangt af van uw fiscale profiel en strategie.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Hoe bepalen jullie de werkelijke waarde van een object? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Wij baseren ons niet uitsluitend op de vraagprijs van de verkoper. Wij analyseren recente transacties in de omgeving en berekenen de volledige verwervingskosten voordat een bod wordt uitgebracht.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Wij gaan nooit uit van de vraagprijs. Wij vergelijken elk object met lokale transactiegegevens, beoordelen de inkomsten en exploitatiekosten en berekenen de totale verwervingskosten, zodat u het werkelijke rendement kent voordat u zich vastlegt.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Ik kan niet regelmatig naar Hongarije reizen. Hoe regelen jullie renovaties? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Wij treden op als lokaal projectmanager. Wij selecteren en screenen aannemers, bewaken budgetten en planning en verstrekken periodieke foto- en videorapportages. U behoudt volledig inzicht en controle zonder fysiek aanwezig te hoeven zijn.</div></div>
+                <div class="faq-question">Hoe verloopt de uitvoering als ik niet vaak kan reizen? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Een lokale projectmanager houdt toezicht op elke verbeterings- of ontwikkelingsfase. Wij screenen aannemers, bewaken budget en planning en sturen regelmatig foto- en video-updates, zodat u vanuit het buitenland de volledige controle houdt.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Wat zijn de gebruikelijke aankoopkosten in Hongarije? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">U dient rekening te houden met: 4% overdrachtsbelasting, circa 1% juridische kosten, en een beperkte administratieve registratievergoeding. Wij verstrekken vooraf een volledig kostenoverzicht.</div></div>
+                <div class="faq-question">Met welke soorten activa werken jullie? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Wij richten ons op inkomstengenererende reële activa: residentieel, commercieel en hospitality-vastgoed, plus gescreende groene projecten. Elke kans wordt beoordeeld op rendement, risico en ROI.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Begeleiden jullie zowel woningvastgoed als bedrijfsvastgoed? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Wij begeleiden zowel woningvastgoed als bedrijfsvastgoed. Onze focus ligt op rendement en risicobeheersing. Of het nu gaat om een appartement of een logistiek object, wij selecteren het type vastgoed dat aansluit bij uw investeringsdoelstellingen.</div></div>
+                <div class="faq-question">Welke groene projecten bieden jullie aan? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Via ons lokale netwerk vinden wij off-market duurzame en hernieuwbare-energieprojecten in Hongarije, zoals zonne-energie met opslag, wind- of biobrandstofprojecten. Meestal gaat het om projecten die kapitaal, een strategische partner of herstructurering nodig hebben. Wij coördineren sourcing, prijsonderhandeling, juridische due diligence en de vennootschapsstructuur, van eerste contact tot closing.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Kunnen jullie helpen bij financiering in Hongarije? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Financiering voor buitenlandse investeerders kan complex zijn. Wij kunnen u in contact brengen met lokale banken.</div></div>
+                <div class="faq-question">Kunnen jullie helpen bij financiering? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Wij kunnen u in contact brengen met lokale bankpartners. Wel raden wij aan liquide middelen beschikbaar te hebben, zodat u snel kunt handelen bij off-market kansen.</div></div>
             </div>
         </div>
 
@@ -645,32 +654,32 @@ const structuredData = [
             <h3>Vennootschappen &amp; Fiscale Structuur</h3>
 
             <div class="faq-item">
-                <div class="faq-question">Klopt het dat de vennootschapsbelasting in Hongarije 9% bedraagt? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Ja. Hongarije hanteert momenteel het laagste vennootschapsbelastingtarief binnen de Europese Unie: 9%. Dit geldt voor handelsvennootschappen en holdingstructuren, wat Hongarije aantrekkelijk maakt voor internationale activiteiten.</div></div>
+                <div class="faq-question">Hoe concurrerend is de Hongaarse vennootschapsbelasting? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">De Hongaarse vennootschapsbelasting behoort in 2026 tot de laagste van de EU en geldt voor zowel handels- als holdingvennootschappen. Het actuele tarief en de beste structuur voor uw investering worden bij de oprichting bevestigd door gekwalificeerde belastingadviseurs.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Wat is een Kft? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">De Kft (Korlátolt Felelősségű Társaság) is de Hongaarse equivalent van de Nederlandse B.V. De vennootschap biedt beperkte aansprakelijkheid en is de gebruikelijke rechtsvorm voor ondernemingsactiviteiten.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Een Kft is de standaard Hongaarse vennootschap met beperkte aansprakelijkheid, vergelijkbaar met de Nederlandse B.V. Investeerders gebruiken haar om reële activa en groene projectvennootschappen aan te houden en om bedrijfsactiviteiten uit te voeren.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Kan een Nederlandse particulier of B.V. eigenaar zijn van een Hongaarse Kft? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Ja. Zowel een Nederlandse particulier als een Nederlandse B.V. kan 100% aandeelhouder zijn van een Hongaarse Kft.</div></div>
+                <div class="faq-question">Kan een buitenlandse investeerder eigenaar zijn van een Kft? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Ja. Buitenlandse particulieren en vennootschappen, waaronder een Nederlandse B.V., kunnen 100% eigenaar zijn van een Kft. Wij coördineren het volledige oprichtingsproces.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Moet ik fysiek aanwezig zijn om een vennootschap op te richten? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">In de meeste gevallen kan de oprichting op afstand plaatsvinden via een volmacht. Voor het openen van een bankrekening is doorgaans wel een korte persoonlijke afspraak in Hongarije vereist in verband met identificatieverplichtingen (KYC).</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Meestal niet. De inschrijving kan op afstand worden afgerond via een volmacht. Voor het openen van een bankrekening is doorgaans een bezoek van één dag aan Boedapest nodig voor de KYC-controle.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Hoe lang duurt de oprichting van een vennootschap? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Na ondertekening van de documenten vindt de elektronische registratie doorgaans binnen 4 à 5 werkdagen plaats.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">De elektronische inschrijving is doorgaans binnen 7 werkdagen na ondertekening van de documenten afgerond.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Hoeveel startkapitaal is vereist voor een Kft? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Het wettelijk aandelenkapitaal bedraagt 3 miljoen HUF (circa €7.500). Dit bedrag hoeft niet direct bij oprichting op een bankrekening te worden gestort. De inbreng kan binnen maximaal twee jaar plaatsvinden. Directe vereiste: U dient de administratieve en juridische oprichtingskosten te voldoen. Let op: Het volledige aandelenkapitaal moet zijn volgestort voordat dividend kan worden uitgekeerd.</div></div>
+                <div class="faq-question">Hoeveel kapitaal is er vooraf nodig? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Het minimale aandelenkapitaal bedraagt 3 miljoen HUF (circa &euro;7.500). Dit hoeft niet bij de inschrijving te worden gestort, maar moet volledig zijn volgestort voordat het eerste dividend wordt uitgekeerd.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Hoe wordt de boekhouding geregeld voor mijn Kft? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Wij werken samen met betrouwbare adviseurs in Hongarije. Wij brengen u met hen in contact en zorgen dat uw vennootschap vanaf de start voldoet aan alle wettelijke verplichtingen.</div></div>
+                <div class="faq-question">Hoe zit het met de doorlopende boekhouding en compliance? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Wij kunnen u in contact brengen met Engelstalige belasting- en accountantskantoren met ervaring in internationale, grensoverschrijdende investeringen. Balla Consulting verzorgt zelf geen boekhouding.</div></div>
             </div>
         </div>
 
@@ -678,32 +687,28 @@ const structuredData = [
             <h3>Samenwerking met Balla Consulting</h3>
 
             <div class="faq-item">
-                <div class="faq-question">Zijn jullie een groot kantoor? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Balla Consulting is een gespecialiseerd en bewust kleinschalig kantoor. Wij geloven in persoonlijk contact en korte lijnen. U hebt rechtstreeks contact met de directie en wordt niet doorverwezen naar steeds wisselende contactpersonen.</div></div>
+                <div class="faq-question">Hoe worden de diensten in rekening gebracht? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Bij aankopen rekenen wij een succesvergoeding van 2,5% van de aankoopprijs, uitsluitend verschuldigd bij succesvolle afronding. Juridische kosten (afzonderlijk gefactureerd door de advocaat), btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig) zijn niet inbegrepen. De oprichting van een vennootschap wordt uitgevoerd door onze partner-advocaat tegen een vaste prijs van &euro;1.200, die rechtstreeks factureert. Alle vergoedingen worden schriftelijk vastgelegd in een getekende opdrachtovereenkomst voordat het werk begint.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Hoe worden jullie diensten gefactureerd? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Wij maken vooraf duidelijke afspraken. Bij vastgoed rekenen wij een vaste startvergoeding en een aanvullende vergoeding bij aankoop. Voor vennootschappen hanteren wij vaste tarieven. Alle afspraken leggen wij vooraf schriftelijk vast.</div></div>
+                <div class="faq-question">Waarom niet rechtstreeks naar de verkoper gaan? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">De makelaar van de verkoper, of de adviseur van de projecteigenaar, werkt voor de verkoper. Balla Consulting werkt voor de investeerder.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Kunnen jullie ook ondersteunen bij verhuizing naar Hongarije? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Ja. Wij kunnen begeleiden bij verblijfsregistratie, belastingnummers en huisvesting.</div></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question">Waarom een aankoopbegeleider inschakelen in plaats van rechtstreeks bij de verkoper kopen? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">De makelaar van de verkoper werkt voor de verkoper en streeft naar de hoogste prijs. Wij werken voor u. Wij beoordelen het object kritisch, onderhandelen scherp en zorgen dat u niet voor onverwachte risico's komt te staan.</div></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question">Wat bedoelen jullie met een zorgvuldige werkwijze? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Wij werken strikt binnen de geldende wet- en regelgeving en maken geen gebruik van twijfelachtige constructies. Overeenkomsten, vergunningen en aangiften worden correct en zorgvuldig afgehandeld. Zo beschermen wij uw vermogen en uw reputatie.</div></div>
+                <div class="faq-question">Wat houdt de &ldquo;Compliance First&rdquo;-aanpak in? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Elk contract, iedere vergunning en elke belastingaangifte die wij coördineren, wordt strikt volgens Hongaars en Europees recht afgehandeld. Wij nemen geen shortcuts.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Beschikken jullie over een juridisch netwerk? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Ja. Wij geven zelf geen juridisch advies, maar werken samen met gespecialiseerde vastgoed- en ondernemingsadvocaten in Hongarije die de juridische uitvoering verzorgen.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Ja. Wij coördineren betrouwbare transactie- en ondernemingsadvocaten, die al het juridische werk uitvoeren.</div></div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Waarom werken internationale investeerders met Balla Consulting? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Wij combineren het perspectief van een internationale investeerder met een directe lokale aanwezigheid in Hongarije. U werkt met een team dat begrijpt hoe investeerders kansen beoordelen en dat de lokale markt van binnenuit kent.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Hoe start ik het traject? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We beginnen met een <a href='#schedule' style='color:var(--gold);'>kosteloos kennismakingsgesprek</a> waarin we uw situatie en plannen bespreken. Op basis daarvan bepalen we samen de vervolgstappen en de aanpak die daarbij past. Een afspraak kunt u eenvoudig aanvragen via de contactpagina op onze website.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Plan een vertrouwelijk <a href='#schedule' style='color:var(--gold);'>kennismakingsgesprek</a>. Wij bespreken uw investeringsdoelen, budget en voorkeur voor typen activa, en presenteren vervolgens passende kansen en de juiste structuur voor uw investering.</div></div>
             </div>
         </div>
     </div>
@@ -720,5 +725,4 @@ const structuredData = [
 
 <MobileCTA callLabel="Bel Nu" emailLabel="E-mail" />
 
-</body>
 </BaseLayout>

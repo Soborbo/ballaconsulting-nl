@@ -1,0 +1,15 @@
+---
+import { TURNSTILE_SITE_KEY } from '../lib/turnstile';
+
+interface Props {
+  theme?: 'light' | 'dark' | 'auto';
+}
+const { theme = 'auto' } = Astro.props;
+const lang = (Astro.currentLocale ?? '').slice(0, 2) || 'auto';
+---
+{TURNSTILE_SITE_KEY && (
+  <>
+    <div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-theme={theme} data-language={lang} data-size="flexible" style="margin:12px 0;"></div>
+    <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  </>
+)}

@@ -1,7 +1,19 @@
 #:schema node_modules/wrangler/config-schema.json
 name = "ballaconsulting-nl"
-compatibility_date = "2025-04-01"
+compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
+
+# Per-IP rate limit for /api/error-report (src/lib/errors/error-report.ts)
+[[kv_namespaces]]
+binding = "RATE_LIMIT_KV"
+id = "285a265305f341a9a62ea57bb4315d1c"
+
+# Error tracker (src/lib/errors/tracker-server.ts). Secrets, not here (public repo):
+#   RESEND_API_KEY, ERROR_EMAIL_TO (CRITICAL alert recipient), TURNSTILE_SECRET_KEY
+[vars]
+PUBLIC_SITE_ID = "ballaconsulting-nl"
+ENVIRONMENT = "production"
+ERROR_ALERT_FROM = "Balla Consulting Alerts <noreply@ballaconsulting.com>"
 
 [assets]
 directory = "dist/client"

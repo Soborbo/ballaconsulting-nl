@@ -123,7 +123,7 @@ export function buildErrorConfig(env: Record<string, string>): ServerTrackerConf
   return {
     siteId: env.PUBLIC_SITE_ID || 'unknown',
     deployId: env.CF_PAGES_COMMIT_SHA || '',
-    env: env.CF_PAGES_BRANCH === 'main' ? 'production'
+    env: env.CF_PAGES_BRANCH === 'main' || env.ENVIRONMENT === 'production' ? 'production'
        : env.CF_PAGES_BRANCH ? 'preview'
        : 'development',
     sheetsWebhookUrl: env.ERROR_SHEETS_WEBHOOK_URL,

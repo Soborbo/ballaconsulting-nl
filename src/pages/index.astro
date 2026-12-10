@@ -8,6 +8,7 @@ import StickyBar from '../components/StickyBar.astro';
 import Footer from '../components/Footer.astro';
 import MobileCTA from '../components/MobileCTA.astro';
 import MainScripts from '../components/MainScripts.astro';
+import Turnstile from '../components/Turnstile.astro';
 import logoWhite from '../assets/logo-white.svg';
 import budapestHero from '../assets/budapest1.webp';
 import mariaBalla from '../assets/maria-balla.webp';
@@ -23,7 +24,7 @@ const structuredData = [
     "name": "Balla Consulting",
     "url": "https://ballaconsulting.com",
     "logo": "https://ballaconsulting.com/logo-white.svg",
-    "description": "Look beyond the Netherlands and invest in Hungary. Turn-key investment infrastructure, property sourcing, renovation management and company setup.",
+    "description": "Look beyond the Netherlands and invest in Hungary. Off-market real assets, vetted green projects, project management and company setup.",
     "email": "maria.balla@ballaconsulting.com",
     "telephone": "+31618445121",
     "address": {"@type": "PostalAddress", "addressLocality": "Amstelveen", "addressCountry": "NL"},
@@ -35,7 +36,7 @@ const structuredData = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Balla Consulting – Your Way to Growth",
-    "description": "Look beyond the Netherlands and invest in Hungary. Turn-key investment infrastructure, property sourcing, renovation management and company setup.",
+    "description": "Look beyond the Netherlands and invest in Hungary. Off-market real assets, vetted green projects, project management and company setup.",
     "url": "https://ballaconsulting.com/",
     "inLanguage": "en",
     "publisher": {"@type": "Organization", "name": "Balla Consulting"}
@@ -45,9 +46,9 @@ const structuredData = [
 
 <BaseLayout
   title="Balla Consulting – Your Way to Growth"
-  description="Look beyond the Netherlands and invest in Hungary. Balla Consulting provides turn-key investment infrastructure, property sourcing, renovation management and company setup."
+  description="Look beyond the Netherlands and invest in Hungary. Balla Consulting provides off-market real assets, vetted green projects, project management and company setup."
   ogTitle="Balla Consulting – Your Way to Growth"
-  ogDescription="Look beyond the Netherlands and invest in Hungary. Turn-key investment infrastructure, property sourcing, renovation management and company setup."
+  ogDescription="Look beyond the Netherlands and invest in Hungary. Off-market real assets, vetted green projects, project management and company setup."
   ogImage="https://ballaconsulting.com/assets/og-index.jpg"
   ogUrl="https://ballaconsulting.com/"
   ogType="website"
@@ -93,7 +94,7 @@ const structuredData = [
             <p class="hero-tagline">Invest in <strong>Hungary</strong> Seamlessly</p>
             <h1>Maximize Yield<br><span>Minimize Risk</span></h1>
             <div class="hero-divider"></div>
-            <p style="font-size:16px;">Undervalued Assets &middot; Strategic Investment in Hungary</p>
+            <p style="font-size:16px;">Off-Market Real Assets &middot; Green Projects &middot; Market Entry</p>
             <a href="#schedule" class="hero-cta-btn" style="margin-top:35px;">Schedule a FREE Initial Consultation</a>
         </div>
         <a href="#challenge" class="hero-scroll-arrow" aria-label="Scroll down">
@@ -101,6 +102,7 @@ const structuredData = [
         </a>
     </div>
 </section>
+
 
 <!-- ===== INVESTOR CHALLENGE & SOLUTION ===== -->
 <section class="challenge-section" id="challenge">
@@ -117,6 +119,7 @@ const structuredData = [
             <div class="challenge-box">
                 <h3><span class="icon-dot"></span> The Solution</h3>
                 <p>We provide a turn-key infrastructure for your capital. From sourcing undervalued properties or industrial assets, negotiating the best price to managing renovations and full company setup, Balla Consulting handles the entire process.</p>
+                <p>Alongside the core income-generating real asset acquisitions, we leverage our local network to source vetted green projects and renewable infrastructure opportunities&mdash;connecting international capital with high-potential developments seeking liquidity or strategic partners.</p>
                 <p class="highlight">We do the hard work, you own the asset.</p>
             </div>
         </div>
@@ -135,11 +138,11 @@ const structuredData = [
                 <p class="photo-role">Chief Advisor</p>
             </div>
             <div class="about-text">
-                <p>I am Maria Balla, a native Hungarian based in Amsterdam since 2018 and the founder of Balla Consulting. Together with my team, we advise institutions, private investors and entrepreneurs who want to invest in Hungary through real estate acquisitions, business assets, company formation or cross-border structures.</p>
-                <p>Living and working internationally gives me a clear understanding of how sophisticated investors assess opportunities. In many mature markets in Western Europe, investors face lower yields, rising acquisition costs, flat growth and limited flexibility in managing rental assets. Hungary offers an alternative within the European Union, combining attractive entry prices, stronger growth potential and more flexible tenancy structures.</p>
-                <p>Together with my team, I have supported clients with property acquisitions, renovation oversight and rental operations. This hands-on experience enables us to manage due diligence, pricing negotiations and tenant placement with close local oversight.</p>
-                <p>Hungary's 9% corporate income tax — the lowest in the European Union — can provide structural advantages when properly aligned with your investment strategy.</p>
-                <p>We provide personalised guidance at every stage of the investment process, helping clients navigate the Hungarian market with clarity and confidence.</p>
+                <p>I am Maria Balla, a native Hungarian based in Amsterdam since 2018 and the founder of Balla Consulting. Together with my team, we advise family offices, institutions, private investors and entrepreneurs looking to deploy capital in Hungary through income-generating real assets, vetted green projects and company formation.</p>
+                <p>Living and working internationally gives me a clear understanding of how institutional investors assess opportunities. In many mature Western European markets, investors face compressed yields, rising acquisition costs, flat growth and limited operational flexibility. Hungary offers a compelling alternative within the European Union, combining attractive entry prices, stronger growth potential and more flexible commercial and tenancy structures.</p>
+                <p>I support clients across the full lifecycle of real asset investments, from sourcing residential, commercial and hospitality assets as well as green energy developments to overseeing project management, due diligence, price negotiations and ongoing operations with close local oversight.</p>
+                <p>Through our network of partners, we can also advise on tax-efficient structures, where these are properly aligned with your international investment strategy.</p>
+                <p>We provide personalised guidance at every stage of the process, helping clients navigate the Hungarian market with clarity and confidence.</p>
                 <p>You retain ownership.<br>We provide local oversight, transparency and high-quality delivery.</p>
                 <p>If you are considering investing in Hungary, I welcome a confidential conversation.</p>
                 <p class="about-signature">Maria Balla</p>
@@ -148,15 +151,16 @@ const structuredData = [
         <div class="team-grid">
             <div class="team-member">
                 <div class="member-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="20"/><line x1="4" y1="5" x2="20" y2="5"/><path d="M4 5L2 13c0 1.7 1.3 3 3 3s3-1.3 3-3L6 5"/><path d="M18 5l2 8c0 1.7-1.3 3-3 3s-3-1.3-3-3l2-8"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="10" y1="22" x2="14" y2="22"/></svg></div>
-                <h4>Dr. Judit Márton</h4>
+                <h4>Dr. Zoltán Pankotai</h4>
+                <p class="member-associate">&amp; associate: Diána Szekeres</p>
                 <p>Legal Advisor and Attorney</p>
-                <p class="member-bio">With over 20 years of experience, Dr. Judit Márton specialises in real estate law and company incorporation, supporting international investors in expanding their portfolios and business presence in Hungary.</p>
+                <p class="member-bio">With over 30 years of experience, Dr. Zoltán Pankotai specialises in asset acquisitions, transactional law and company incorporation, supporting international investors in expanding their portfolios and business presence in Hungary.</p>
             </div>
             <div class="team-member">
                 <div class="member-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
                 <h4>Csaba Gidró</h4>
-                <p>Renovation Advisor</p>
-                <p class="member-bio">Csaba Gidró brings 15+ years of experience in property renovation, overseeing projects from planning to completion. He ensures smooth delivery and high-quality outcomes for our clients.</p>
+                <p>Technical &amp; Project Advisor</p>
+                <p class="member-bio">With over 15 years of experience in construction and technical project delivery, Csaba Gidró oversees projects from planning to completion. Supported by a vetted network of local contractors and specialists, he ensures smooth delivery, cost control and quality.</p>
             </div>
         </div>
     </div>
@@ -166,10 +170,10 @@ const structuredData = [
 <section class="services-section" id="services">
     <div class="container">
         <h2 class="section-title">Comprehensive Support</h2>
-        <p class="section-subtitle">For real estate and business expansion</p>
+        <p class="section-subtitle">For real asset investments and business expansion</p>
         <div class="services-columns">
             <div class="service-column">
-                <h3>Real Estate Support in Hungary</h3>
+                <h3>Income-Generating Real Assets in Hungary</h3>
                 <div class="service-item">
                     <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
                     <div>
@@ -187,8 +191,8 @@ const structuredData = [
                 <div class="service-item">
                     <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
                     <div>
-                        <h4>Renovation Management</h4>
-                        <p>Overseeing renovation to maximize ROI</p>
+                        <h4>Project Management</h4>
+                        <p>Overseeing upgrades and project delivery to maximize ROI</p>
                     </div>
                 </div>
             </div>
@@ -228,44 +232,44 @@ const structuredData = [
                 <p>We leverage our local network and sourcing capabilities beyond standard property portals, providing access to investment opportunities with genuine value-add potential.</p>
             </div>
             <div class="solve-card">
-                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5l9-7 9 7"/><path d="M5 9.5v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M2 21c2-1 4-1.5 6-1.5s4 1 6 1.5 4 .5 6-.5"/><path d="M9 14h6v4.5H9z"/></svg></div>
-                <h3>Reaching Flexible Rental Market</h3>
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+                <h3>Vetted Green Investments</h3>
                 <p class="challenge-label">The Challenge</p>
-                <p>In many EU economies, strong tenant protections, rent regulation and limited contractual flexibility can reduce investor control and constrain returns.</p>
+                <p>Investors seeking green assets in Central Europe often face limited local networks, regulatory complexity and a lack of transparent deal flow.</p>
                 <p class="solution-label">Solution</p>
-                <p>We guide you into a market where ownership rights are clearly defined and protected. In Hungary, rental prices are determined by market conditions, and fixed-term tenancy agreements are fully enforceable. This gives investors greater flexibility and helps preserve both liquidity and profitability.</p>
-            </div>
-            <div class="solve-card">
-                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
-                <h3>Key to Growth</h3>
-                <p class="challenge-label">The Challenge</p>
-                <p>In highly developed economies the real estate market is already priced at premium, thus limiting meaningful capital growth.</p>
-                <p class="solution-label">Solution</p>
-                <p>We focus on markets such as Hungary, where entry prices remain accessible and capital growth is strong.</p>
+                <p>We identify off-market green projects in Hungary that need capital injection or strategic restructuring, and coordinate sourcing, price negotiation, legal due diligence and structuring end to end.</p>
             </div>
             <div class="solve-card">
                 <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
                 <h3>Legal Security</h3>
                 <p class="challenge-label">The Challenge</p>
-                <p>Navigating a foreign legal system can feel risky and unclear.</p>
+                <p>Navigating a foreign legal system can feel risky, unclear and time-consuming.</p>
                 <p class="solution-label">Solution</p>
-                <p>Balla Consulting protects your interests with a "Compliance First" standard. Verifying each of your documents with a real estate attorney ensures your ownership and the safety of your investment.</p>
-            </div>
-            <div class="solve-card">
-                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M14.7 10.3a1 1 0 0 0 0 1.4l.6.6a1 1 0 0 0 1.4 0l1.3-1.3a3 3 0 0 1-4-4l1.3 1.3z"/></svg></div>
-                <h3>End-to-End Renovation</h3>
-                <p class="challenge-label">The Challenge</p>
-                <p>Managing a renovation from another country introduces additional risks and delays.</p>
-                <p class="solution-label">Solution</p>
-                <p>We act as your project manager on spot, reviewing contractors, enforcing timelines, controlling budgets. We transform underperforming properties into income-generating assets, guided by strong local market knowledge.</p>
+                <p>Our &ldquo;Compliance First&rdquo; standard protects your interests at every stage. Specialised attorneys verify every document, contract and permit, securing your ownership and ensuring each investment is fully compliant with Hungarian and EU law.</p>
             </div>
             <div class="solve-card">
                 <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></div>
                 <h3>Tax Advantage</h3>
                 <p class="challenge-label">The Challenge</p>
-                <p>Higher tax rates in parts of Western Europe may impact profit margins for cross-border businesses.</p>
+                <p>Higher tax rates in parts of Western Europe can reduce profit margins for cross-border investments.</p>
                 <p class="solution-label">Solution</p>
-                <p>We advise on the potential benefits of Hungary's 9% corporate tax rate, where applicable, and support company setup and compliance—so you can focus on growth.</p>
+                <p>We advise on the benefits of Hungary's corporate tax regime, where applicable, and support company set-up and compliance, so you can focus on growth.</p>
+            </div>
+            <div class="solve-card">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M14.7 10.3a1 1 0 0 0 0 1.4l.6.6a1 1 0 0 0 1.4 0l1.3-1.3a3 3 0 0 1-4-4l1.3 1.3z"/></svg></div>
+                <h3>End-to-End Project Management</h3>
+                <p class="challenge-label">The Challenge</p>
+                <p>Managing a project remotely adds risk and delays.</p>
+                <p class="solution-label">Solution</p>
+                <p>As your local project manager, we vet contractors, manage permits, enforce timelines and control budgets and quality, turning underperforming assets into income-generating investments.</p>
+            </div>
+            <div class="solve-card">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5l9-7 9 7"/><path d="M5 9.5v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M2 21c2-1 4-1.5 6-1.5s4 1 6 1.5 4 .5 6-.5"/><path d="M9 14h6v4.5H9z"/></svg></div>
+                <h3>Flexible Lease Structures</h3>
+                <p class="challenge-label">The Challenge</p>
+                <p>Strict tenant protection, rent regulation and rigid contracts in many EU markets limit investor control and constrain returns.</p>
+                <p class="solution-label">Solution</p>
+                <p>Hungary offers protected ownership rights, market-based rents and fully enforceable fixed-term lease agreements across residential, commercial and hospitality assets, supporting both liquidity and long-term profitability.</p>
             </div>
         </div>
     </div>
@@ -281,31 +285,22 @@ const structuredData = [
             <div class="fee-card">
                 <div class="fee-card-header">
                     <h3>The Acquisition Suite</h3>
-                    <p>For the investor who wants a secure purchase but plans to manage the property independently.</p>
+                    <p>For investors who want a secure acquisition and will manage the asset themselves.</p>
                 </div>
                 <div class="fee-card-body">
                     <div class="fee-item">
-                        <p class="fee-label">Engagement Retainer</p>
-                        <p class="fee-value">€950</p>
-                        <p class="fee-note">Deducted from final fee. Covers initial research and on-site due diligence.</p>
-                    </div>
-                    <div class="fee-item">
-                        <p class="fee-label">Success Fee</p>
-                        <p class="fee-value">2.0% of purchase price</p>
-                        <p class="fee-note">Upon successful completion of the acquisition.</p>
-                    </div>
-                    <div class="fee-item">
-                        <p class="fee-label">Minimum Total Fee</p>
-                        <p class="fee-value">€3,000</p>
-                        <p class="fee-note">Excludes VAT and statutory notary/state fees.</p>
+                        <p class="fee-label">Acquisition Fee</p>
+                        <p class="fee-value">2.5% of purchase price</p>
+                        <p class="fee-note">Payable on successful completion of the acquisition.</p>
                     </div>
                     <h4 style="margin-top: 16px;">Includes:</h4>
                     <ul style="list-style:none; margin-top: 8px;">
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Asset Sourcing</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Due Diligence & Legal Coordination</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Price Negotiation & Contract Review</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Key Handover & Meter Check</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Off-market asset sourcing</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Due diligence &amp; coordination of legal work</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Price negotiation &amp; contract review</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Closing &amp; asset handover</li>
                     </ul>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Not included:</strong> legal fees (invoiced separately by the attorney), VAT, statutory notary and state fees, and certified translations of foreign corporate documents (if required).</p>
                 </div>
                 <a href="#contact" class="fee-cta">Request Proposal</a>
             </div>
@@ -314,29 +309,30 @@ const structuredData = [
             <div class="fee-card">
                 <div class="fee-card-header">
                     <h3>The Value-Add Suite</h3>
-                    <p>For the investor who wants a turn-key asset delivered ready for rental.</p>
+                    <p>For investors who want an income-ready asset delivered.</p>
                 </div>
                 <div class="fee-card-body">
                     <div class="fee-item">
                         <p class="fee-label">Acquisition Fee</p>
-                        <p class="fee-value">Same as Acquisition Suite</p>
-                        <p class="fee-note">€950 retainer + 2.0% success fee (min. €3,000)</p>
+                        <p class="fee-value">2.5% of purchase price</p>
+                        <p class="fee-note">As in the Acquisition Suite.</p>
                     </div>
                     <div class="fee-item">
-                        <p class="fee-label">Renovation Oversight Fee</p>
-                        <p class="fee-value">15% of renovation budget</p>
+                        <p class="fee-label">Project Management Fee</p>
+                        <p class="fee-value">15% of project budget</p>
                         <p class="fee-note">5% at start · 5% at midterm · 5% at completion</p>
                     </div>
                     <div class="fee-item">
-                        <p class="fee-label">Property Management</p>
-                        <p class="fee-value">12% monthly rent</p>
+                        <p class="fee-label">Asset Management</p>
+                        <p class="fee-value">12% of monthly lease income</p>
                         <p class="fee-note">Maintenance, repairs and third-party costs charged separately.</p>
                     </div>
                     <div class="fee-item">
-                        <p class="fee-label">Tenant Placement Service</p>
-                        <p class="fee-value">15% of the annual rent</p>
-                        <p class="fee-note">One-time fee.</p>
+                        <p class="fee-label">Leasing Service</p>
+                        <p class="fee-value">15% of the annual lease income</p>
+                        <p class="fee-note">Charged once.</p>
                     </div>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Not included:</strong> legal fees (invoiced separately by the attorney), VAT, statutory notary and state fees, and certified translations of foreign corporate documents (if required).</p>
                 </div>
                 <a href="#contact" class="fee-cta">Request Proposal</a>
             </div>
@@ -344,22 +340,25 @@ const structuredData = [
             <!-- Corporate Package -->
             <div class="fee-card">
                 <div class="fee-card-header">
-                    <h3>Hungary Market Entry (Kft)</h3>
-                    <p>For entrepreneurs establishing a low-tax entity.</p>
+                    <h3>Hungary Market Entry (Kft) &mdash; Bilingual Service</h3>
+                    <p>For international investors establishing a Hungarian company (Kft), with full English&ndash;Hungarian support.</p>
                 </div>
                 <div class="fee-card-body">
                     <div class="fee-item">
                         <p class="fee-label">Fixed Price</p>
-                        <p class="fee-value">€1,850</p>
-                        <p class="fee-note">Excludes VAT and statutory notary/state fees.</p>
+                        <p class="fee-value">€1,200</p>
                     </div>
                     <h4 style="margin-top: 16px;">Includes:</h4>
                     <ul style="list-style:none; margin-top: 8px;">
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Kft (B.V) Registration & Deed of Foundation</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> VAT & Chamber of Commerce Registration</li>
-                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bank Account Introduction</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> End-to-end bilingual coordination (English &amp; Hungarian)</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bilingual Deed of Foundation (Hungarian &amp; English) &amp; Court Registration</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Optional English Company Registry data filing</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Tax, VAT &amp; Chamber of Commerce Registration</li>
+                        <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Corporate Bank Account Introduction</li>
                         <li style="padding: 4px 0; padding-left: 16px; position: relative; font-size: 14px;"><svg style="position:absolute;left:0;top:6px;width:12px;height:12px;color:var(--gold);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Registered Address Setup Assistance</li>
                     </ul>
+                    <p class="fee-note" style="margin-top:14px;"><strong>Not included:</strong> VAT, statutory notary and state fees, and certified translations of foreign corporate documents (if required).</p>
+                    <p class="fee-note" style="margin-top:8px;">Delivered by our partner attorney, who invoices directly.</p>
                 </div>
                 <a href="#contact" class="fee-cta">Request Proposal</a>
             </div>
@@ -368,14 +367,15 @@ const structuredData = [
             <div class="fee-card fee-card-full" style="border: 2px dashed var(--gold); background: linear-gradient(135deg, rgba(197,160,89,0.04), rgba(10,25,47,0.06)); box-shadow: 0 4px 20px rgba(197,160,89,0.1);">
                 <div class="fee-card-header" style="background: transparent; border-bottom: 1px solid rgba(197,160,89,0.2);">
                     <h3 style="color: var(--navy); font-size: 26px;">Custom Package</h3>
-                    <p style="color: var(--text); font-size: 16px;">Need something specific? Let's discuss your requirements.</p>
+                    <p style="color: var(--text); font-size: 16px;">For complex investments, multi-asset portfolios and green projects.</p>
                 </div>
                 <div class="fee-card-body" style="display:flex; align-items:center; justify-content:center; min-height: 150px;">
-                    <p style="color: var(--text); text-align:center; font-size: 17px; line-height:1.8;">We offer tailored solutions for complex cross-border investments and multi-property portfolios.<br><span style="color:var(--gold); font-weight:700; font-size:14px; letter-spacing:1px; text-transform:uppercase; margin-top:10px; display:inline-block;">Tell us what you need — we'll build it.</span></p>
+                    <p style="color: var(--text); text-align:center; font-size: 17px; line-height:1.8;">Tailored solution, quoted after an initial consultation.<br><span style="color:var(--gold); font-weight:700; font-size:14px; letter-spacing:1px; text-transform:uppercase; margin-top:10px; display:inline-block;">Tell us what you need — we'll build it.</span></p>
                 </div>
                 <a href="#contact" class="fee-cta" style="background: var(--gold); color: var(--navy); font-size: 14px; padding: 14px 36px;">Contact Us</a>
             </div>
         </div>
+        <p class="fees-footnote">All services start after a signed engagement agreement setting out the scope, fees and terms.</p>
     </div>
 </section>
 
@@ -421,7 +421,7 @@ const structuredData = [
                     <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
                     <h3>Responsibility</h3>
                     <ul>
-                        <li><strong>Personalized Investment Strategy:</strong> Your financial objectives determine the direction. We listen first, then build a structured plan — whether for real estate or company formation.</li>
+                        <li><strong>Personalized Investment Strategy:</strong> Your financial objectives determine the direction. We listen first, then build a structured plan — whether for real asset investments or company formation.</li>
                         <li><strong>Active Oversight:</strong> Your capital is treated with the same discipline as our own. Every step is handled transparently and within the legal framework.</li>
                     </ul>
                 </div>
@@ -490,6 +490,7 @@ const structuredData = [
             <p>With the keys secured, we delivered a "Design-Led" renovation.</p>
             <p><strong>The Team:</strong> We tendered the project to three vetted contractors and selected the mid-priced option: a team with verified references and performance guarantees.</p>
             <p><strong>The Design:</strong> We refused to compromise on materials. We personally sourced high-quality finishes and specialized decor painters to create a "luxury boutique" feel</p>
+            <p><strong>Energy Efficiency &amp; Value-Add Upgrade:</strong> We upgraded the apartment's energy efficiency as part of the renovation, following our high sustainability standards. Backed by transparent project management, this approach lowers running costs and creates a sustainable prime asset aligned with modern European standards.</p>
             <p><strong>The Control:</strong> We implemented daily on-site supervision. Every stage of the work was inspected and photographed. This strict oversight kept the superb quality.</p>
 
             <h3>The Result</h3>
@@ -515,7 +516,7 @@ const structuredData = [
             </div>
             <div class="guide-promo-text">
                 <h2>Free Investor's Guide</h2>
-                <p>Everything you need to know before investing in Hungarian real estate or setting up a company — in one comprehensive guide.</p>
+                <p>Everything you need to know before investing in Hungary or setting up a company — in one comprehensive guide.</p>
                 <ul>
                     <li>Best cities to live &amp; invest in</li>
                     <li>Tax benefits &amp; residency options</li>
@@ -591,6 +592,7 @@ const structuredData = [
                         </div>
                         <label for="contact-message" class="sr-only">Your Message</label>
                         <textarea id="contact-message" name="message" placeholder="Your Message" required></textarea>
+                        <Turnstile theme="light" />
                         <div class="contact-form-btn">
                             <button type="submit">Send</button>
                         </div>
@@ -618,43 +620,43 @@ const structuredData = [
         <p class="section-subtitle">Everything you need to know before investing</p>
 
         <div class="faq-category">
-            <h3>Real Estate Investment &amp; Acquisition</h3>
+            <h3>Investment &amp; Acquisition</h3>
 
             <div class="faq-item">
-                <div class="faq-question">Why should I invest in Budapest? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Many mature markets are characterised by lower yields, high acquisition costs and limited rental flexibility. Budapest offers attractive entry prices, strong rental demand and long-term growth potential within the European Union. Combined with enforceable fixed-term tenancy agreements and a favourable corporate tax environment, Hungary provides a compelling alternative for international investors.</div></div>
+                <div class="faq-question">Why invest in Hungary? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Hungary is an EU member state with lower entry prices than mature Western European markets and stronger growth potential. Budapest offers strong rental demand and enforceable fixed-term tenancies across residential, commercial and hospitality assets. Across the country, renewable and sustainability projects are looking for capital and strategic partners.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Is it safe for a foreign investor to buy a property in Hungary? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Yes. The Hungarian Land Registry is a fully digital and centralized system. Ownership rights are absolute and protected by EU law. We perform a complete title deed check before any offer is made.</div></div>
+                <div class="faq-question">Is it safe for a foreign investor to acquire assets in Hungary? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Yes. Ownership is protected under EU law, and Hungary's land registry is digital and centralised. Before any offer, we coordinate a full legal check of the asset: the title for property, and the company, permits and contracts for project companies.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">What is "Off-Market" sourcing? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Most high-value deals never appear on public portals. We source properties through municipal tenders, liquidation auctions, and our private network. This allows you to acquire assets at true market value.</div></div>
+                <div class="faq-question">What is &ldquo;off-market&rdquo; sourcing? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">We find opportunities via our local network. For property, that means municipal tenders, liquidation auctions and our private network. For green projects, it means talking directly to developers and owners who are looking for liquidity, a strategic partner or a buyer.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Can I buy property as a private individual or do I need a company? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">EU citizens can purchase residential property in Hungary without restriction. Non-EU citizens can also acquire property through a well-established approval process that is typically completed within a few weeks. Depending on your tax profile, investment strategy and portfolio size, holding property through a Hungarian company (Kft) may offer significant advantages. This structure is particularly effective for international investors, family offices and institutional buyers seeking efficient and scalable ownership. We advise on the optimal setup and manage the entire legal and administrative process from start to finish.</div></div>
+                <div class="faq-question">Can I invest as a private individual, or do I need a company? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">EU citizens can buy residential property without restriction. Non-EU buyers apply for an approval, which usually takes a few weeks. For commercial, hospitality, large real estate and green investments, holding the asset through a Hungarian Kft is often more efficient. The right structure depends on your tax profile and strategy.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">How do you verify the true value of a property? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We do not rely on the seller's asking price. We cross-reference the property with actual transaction data from the area and assess the "Total Cost of Acquisition" to ensure the numbers stack up before you bid.</div></div>
+                <div class="faq-question">How do you verify an asset's true value? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">We never rely on the asking price. We compare each asset with local transaction data, review its income and running costs, and calculate the total cost of acquisition, so you see the real return before you commit.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">I cannot travel to Hungary frequently. How do you handle renovations? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We act as your local project manager. We vet contractors, enforce strict budget controls, and provide you with regular video/photo updates. You retain full control without needing to visit the construction site.</div></div>
+                <div class="faq-question">How is the execution process managed if I can't travel often? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">A local project manager oversees every upgrade or development phase. We vet contractors, enforce budgets and timelines, and send regular photo and video updates, so you keep full control from abroad.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">What are the typical transaction costs in Hungary? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">You should budget approximately 4% for Property Transfer Tax, 1% for legal fees, and a small administrative fee for land registry filing. We provide a full cost breakdown sheet before you make an offer.</div></div>
+                <div class="faq-question">Which asset types do you work with? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">We focus on income-generating real assets: residential, commercial and hospitality properties, plus vetted green projects. Every opportunity is assessed on yield, risk and ROI.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Do you handle commercial real estate or only residential? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We handle both. Our focus is on ROI. Whether that comes from a classic apartment or a logistics warehouse, we source the asset that fits your investment criteria.</div></div>
+                <div class="faq-question">What kind of green projects do you offer? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Through our local network, we source off-market renewable and sustainability projects in Hungary, such as solar and storage, wind or biofuel developments. Typically, these are projects that need capital, a strategic partner or restructuring. We coordinate sourcing, price negotiation, legal due diligence and corporate structuring, from first contact to closing.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Can you help with financing or mortgages in Hungary? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Financing for foreigners can be complex. We can introduce you to local banking partners, though we typically advise clients to have liquid capital ready for the most agile acquisition strategy.</div></div>
+                <div class="faq-question">Can you help with financing? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">We can introduce you to local banking partners. We still recommend having liquid capital available, so you can move quickly on off-market opportunities.</div></div>
             </div>
         </div>
 
@@ -662,32 +664,32 @@ const structuredData = [
             <h3>Corporate Services &amp; Tax Optimization</h3>
 
             <div class="faq-item">
-                <div class="faq-question">Is the 9% Corporate Tax rate real in Hungary? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Yes. Hungary currently has the lowest Corporate Income Tax rate in the European Union at 9%. This applies to trading companies and holding structures, making it highly efficient for cross-border operations.</div></div>
+                <div class="faq-question">How competitive is Hungary's corporate tax? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Hungary's corporate income tax is among the lowest in the EU in 2026 and applies to both trading and holding companies. The current rate and the best structure for your investment are confirmed with qualified tax advisors at the time of set-up.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">What is a Kft? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">A Kft (Korlátolt Felelősségű Társaság) is Hungary's standard limited liability company. It provides limited liability protection and is used by both local and international investors for real estate ownership and business operations.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">A Kft is Hungary's standard limited liability company. Investors use it to hold real assets and green project companies, and to run business operations.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Can a foreign investor own a Hungarian Kft? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Yes. Foreign individuals and companies can own 100% of a Hungarian Kft. We coordinate the full incorporation process, including legal documentation, tax registration and introductions to trusted accounting partners.</div></div>
+                <div class="faq-question">Can a foreign investor own a Kft? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Yes. Foreign individuals and companies can own 100% of a Kft. We coordinate the full incorporation process.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Do I need to be physically present to open the company? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">In most cases, company registration can be handled remotely via Power of Attorney. However, opening a bank account usually requires a one-day personal visit to Budapest for compliance (KYC) checks.</div></div>
+                <div class="faq-question">Do I need to be physically present to open a company? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Usually not. Registration can be completed remotely by power of attorney. Opening a bank account typically requires a one-day visit to Budapest for KYC checks.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">How long does company registration take? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Once the documents are signed, the electronic registration is very fast — typically completed within 7 business days.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Electronic registration is typically completed within 7 business days after the documents are signed.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">How much cash do I need upfront to start the Kft? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">While the legal share capital is 3M HUF (~€7,500), you are not required to deposit this amount into a bank account upon registering the company. You only need to cover the administrative and legal setup fees. Note: You need to fully pay up the capital before you take your first dividend payment.</div></div>
+                <div class="faq-question">How much cash is needed upfront? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">The minimum share capital is 3M HUF (about €7,500). It does not have to be deposited at registration, but it must be fully paid before the first dividend is distributed.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">What about ongoing accounting and compliance? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We are not accountants, but we partner with trusted, English-speaking tax firms in Hungary. We set up the relationship and ensure your company is compliant from day one.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">We can introduce you to English-speaking tax and accounting firms experienced in international cross-border investments. Balla Consulting does not provide accounting services itself.</div></div>
             </div>
         </div>
 
@@ -695,36 +697,28 @@ const structuredData = [
             <h3>Working with Balla Consulting</h3>
 
             <div class="faq-item">
-                <div class="faq-question">Are you a large agency? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">No, Balla Consulting is a boutique firm. You work directly with the founder, ensuring a single point of accountability and consistent communication.</div></div>
+                <div class="faq-question">How are services charged? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">For acquisitions, we charge a 2.5% success fee on the purchase price, payable only on successful completion. Legal fees (invoiced separately by the attorney), VAT, statutory notary and state fees, and certified translations of foreign corporate documents (if required) are not included. Company formation is carried out by our partner attorney at a fixed price of €1,200, invoiced directly. All fees are agreed in writing in a signed engagement agreement before any work begins.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">How do you charge for your services? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We believe in full transparency. Real estate acquisition services are typically structured as an engagement retainer plus a success fee. Company formation services are offered at fixed prices. All fees are agreed in writing before we begin.</div></div>
+                <div class="faq-question">Why not go directly to the seller? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">The seller's agent, or the project owner's advisor, works for the seller. Balla Consulting works for the investor.</div></div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">Can you help with relocation if I decide to move? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Yes. In addition to investment and company formation services, we can assist with relocation matters such as housing arrangements.</div></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question">Why should I use Balla Consulting instead of going directly to the seller? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">The seller's agent works for the seller and is incentivized to get the highest price. We work exclusively for you. Our job is to find the flaws, negotiate the price down, and protect your interests.</div></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question">What is your "Compliance First" approach? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We have zero tolerance for "grey areas." We ensure every contract, renovation permit, and tax filing is strictly legal. This protects your assets and your reputation.</div></div>
+                <div class="faq-question">What is the &ldquo;Compliance First&rdquo; approach? <span class="faq-toggle">+</span></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Every contract, permit and tax filing we coordinate is handled in strict compliance with Hungarian and EU law. We do not cut corners.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Do you have a network of legal professionals? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Yes. We do not provide legal advice ourselves; we coordinate a network of trusted property and corporate legal practitioners in Hungary who execute the legal work.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Yes. We coordinate trusted transactional and corporate lawyers, who carry out all legal work.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">Why do international investors work with Balla Consulting? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We combine an international investor perspective with direct local presence in Budapest. As native Hungarian professionals with established local networks, we help clients navigate legal procedures, pricing, renovations and property management with clarity and confidence.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">We combine an international investor's perspective with a direct local presence in Hungary. You get a team that understands how investors assess opportunities and that knows the local market from the inside.</div></div>
             </div>
             <div class="faq-item">
                 <div class="faq-question">How do I get started? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">We combine an international investor perspective with direct local presence in Budapest. As native Hungarian professionals with established local networks, we help clients navigate legal procedures, pricing, renovations and property management with clarity and confidence.</div></div>
+                <div class="faq-answer"><div class="faq-answer-inner">Book a confidential introductory call. We'll discuss your investment goals, budget and preferred asset types, then present matching opportunities and the right structure for your investment.</div></div>
             </div>
         </div>
     </div>
@@ -736,6 +730,4 @@ const structuredData = [
 
 <MobileCTA />
 
-</body>
-</html>
 </BaseLayout>
