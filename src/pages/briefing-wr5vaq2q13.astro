@@ -1,0 +1,304 @@
+---
+export const prerender = true;
+
+import { Image } from 'astro:assets';
+import '../styles/main.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/Footer.astro';
+import logoWhite from '../assets/logo-white.svg';
+import mariaBalla from '../assets/maria-balla.webp';
+import { WEBINAR, INVESTOR_TYPES, INTERESTS, TICKET_SIZES, TIMELINES } from '../lib/webinar';
+import Turnstile from '../components/Turnstile.astro';
+
+const when = WEBINAR.timeLabel ? `${WEBINAR.dateLabel} · ${WEBINAR.timeLabel}` : `${WEBINAR.dateLabel} · time to be confirmed`;
+const description = `${WEBINAR.title}: a closed-door online session for family offices, institutional and private investors considering Hungary. ${WEBINAR.dateLabel}.`;
+
+---
+
+<BaseLayout
+  title={`${WEBINAR.title} – Balla Consulting`}
+  description={description}
+  ogTitle={`${WEBINAR.title} – Balla Consulting`}
+  ogDescription={description}
+  ogImage="https://ballaconsulting.com/assets/og-index.jpg"
+  ogUrl="https://ballaconsulting.com/briefing-wr5vaq2q13"
+  lang="en"
+  canonicalUrl="https://ballaconsulting.com/briefing-wr5vaq2q13"
+>
+<meta name="robots" content="noindex, nofollow" slot="head" />
+
+<section class="private-list-section deals-page webinar-page">
+    <div class="deals-bg-orb deals-bg-orb--top"></div>
+    <div class="deals-bg-orb deals-bg-orb--bottom"></div>
+
+    <header class="deals-topbar">
+        <a href="/" class="deals-logo-link" aria-label="Balla Consulting – home">
+            <Image src={logoWhite} alt="Balla Consulting" class="deals-logo" />
+        </a>
+        <a href="/" class="deals-back-link">
+            <span aria-hidden="true">&larr;</span> Back to ballaconsulting.com
+        </a>
+    </header>
+
+    <div class="deals-shell">
+        <div class="deals-card" id="webinarContent">
+            <aside class="deals-portrait">
+                <div class="deals-portrait-frame">
+                    <Image src={mariaBalla} alt="Maria Balla – Balla Consulting" class="deals-portrait-img" loading="eager" widths={[220, 320, 440]} sizes="(max-width: 900px) 160px, 220px" />
+                </div>
+                <p class="deals-portrait-name">Maria Balla</p>
+                <p class="deals-portrait-role">Host &middot; Chief Advisor</p>
+                <ul class="webinar-speakers">
+                    <li><strong>Dr. Zoltán Pankotai</strong><span>Legal Advisor and Attorney</span></li>
+                    <li><strong>Financial expert</strong><span>To be announced</span></li>
+                </ul>
+            </aside>
+
+            <div class="deals-content">
+                <h1 class="deals-title">Hungary <em>Investor</em> Briefing</h1>
+                <p class="webinar-when">{when} &middot; Online &middot; English</p>
+                <p class="deals-lede">
+                    A closed-door online session for family offices, institutional and private
+                    investors considering Hungary. Short talks from our founder, our legal advisor
+                    and a financial expert, a concise Hungary market analysis, then an extended
+                    Q&amp;A.
+                </p>
+                <ul class="webinar-agenda">
+                    <li>Where the yield is: residential, commercial and hospitality assets</li>
+                    <li>Green &amp; renewable projects seeking capital and partners</li>
+                    <li>Legal framework for acquiring assets and project companies</li>
+                    <li>Structuring, tax and financing for cross-border investors</li>
+                </ul>
+
+                {WEBINAR.open ? (
+                <form id="webinarForm" class="webinar-form" novalidate>
+                    <h2>Request your seat</h2>
+                    <p class="webinar-form-intro">Seats are limited. A few questions help us tailor the Q&amp;A to your interests.</p>
+
+                    <div class="wf-row">
+                        <label>Full name *<input type="text" name="name" autocomplete="name" required maxlength="200"></label>
+                        <label>Email *<input type="email" name="email" autocomplete="email" required maxlength="320"></label>
+                    </div>
+                    <div class="wf-row">
+                        <label>Organisation<input type="text" name="organisation" autocomplete="organization" maxlength="200"></label>
+                        <label>Country<input type="text" name="country" autocomplete="country-name" maxlength="100"></label>
+                    </div>
+
+                    <label>I am a&hellip; *
+                        <select name="investorType" required>
+                            <option value="">Please choose</option>
+                            {Object.entries(INVESTOR_TYPES).map(([v, l]) => <option value={v}>{l}</option>)}
+                        </select>
+                    </label>
+
+                    <fieldset>
+                        <legend>What interests you? *</legend>
+                        <div class="wf-checks">
+                            {Object.entries(INTERESTS).map(([v, l]) => (
+                                <label class="wf-check"><input type="checkbox" name="interests" value={v}> <span>{l}</span></label>
+                            ))}
+                        </div>
+                    </fieldset>
+
+                    <div class="wf-row">
+                        <label>Planned investment *
+                            <select name="ticketSize" required>
+                                <option value="">Please choose</option>
+                                {Object.entries(TICKET_SIZES).map(([v, l]) => <option value={v}>{l}</option>)}
+                            </select>
+                        </label>
+                        <label>Timeline *
+                            <select name="timeline" required>
+                                <option value="">Please choose</option>
+                                {Object.entries(TIMELINES).map(([v, l]) => <option value={v}>{l}</option>)}
+                            </select>
+                        </label>
+                    </div>
+
+                    <label>Which topics or questions should we cover?
+                        <textarea name="topics" rows="4" maxlength="3000"></textarea>
+                    </label>
+
+                    <div class="wf-hp" aria-hidden="true">
+                        <label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+                    </div>
+
+                    <label class="wf-check wf-consent"><input type="checkbox" name="privacy" required> <span>I agree that Balla Consulting processes my details to handle this request, as described in the <a href="/privacy" target="_blank">privacy policy</a>. *</span></label>
+                    <label class="wf-check wf-consent"><input type="checkbox" name="marketing"> <span>Invite me to future Investor Briefings.</span></label>
+
+                    <Turnstile theme="dark" />
+                    <button type="submit">Request my seat</button>
+                    <p id="webinarStatus" class="wf-status" role="status" aria-live="polite"></p>
+                </form>
+                ) : (
+                <p class="webinar-closed">Registration for this briefing has closed. The next session will be announced soon &mdash; <a href="/deals">join the Private List</a> to be notified.</p>
+                )}
+            </div>
+        </div>
+
+        <div id="webinarSuccess" class="deals-success" style="display:none;">
+            <div class="deals-success-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 12 10 18 20 6"/></svg>
+            </div>
+            <h2>Thank you, we&rsquo;ve received your request.</h2>
+            <p id="webinarSuccessText">We&rsquo;ll email you your personal access link before the briefing.</p>
+            <a id="webinarRegisterBtn" href="#" class="hero-cta-btn" style="display:none;margin:8px 0 24px;" target="_blank" rel="noopener">Complete registration on WebinarGeek</a>
+            <a href="/" class="deals-success-link">Return to ballaconsulting.com &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<Footer />
+
+<style>
+.webinar-when {
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin: -8px 0 18px;
+}
+.webinar-agenda { list-style: none; margin: 0 0 36px; padding: 0; }
+.webinar-agenda li {
+    color: rgba(255,255,255,0.85);
+    font-size: 15px;
+    padding: 6px 0 6px 22px;
+    position: relative;
+}
+.webinar-agenda li::before {
+    content: ''; position: absolute; left: 0; top: 15px;
+    width: 10px; height: 1px; background: var(--gold);
+}
+.webinar-speakers { list-style: none; margin: 28px 0 0; padding: 0; text-align: center; }
+.webinar-speakers li { margin-bottom: 14px; }
+.webinar-speakers strong { display: block; color: var(--white); font-size: 15px; }
+.webinar-speakers span { color: rgba(255,255,255,0.6); font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+
+.deals-page .webinar-form {
+    margin: 0 !important;
+    max-width: none !important;
+    width: 100%;
+}
+.webinar-form {
+    border-top: 1px solid rgba(197,160,89,0.3);
+    padding-top: 28px;
+    display: flex; flex-direction: column; gap: 16px;
+    text-align: left;
+}
+.webinar-form h2 { color: var(--white); font-size: 24px; margin: 0; }
+.webinar-form-intro { color: rgba(255,255,255,0.65) !important; font-size: 14px !important; margin: -8px 0 0 !important; text-align: left !important; }
+.webinar-form label { display: flex; flex-direction: column; gap: 6px; color: rgba(255,255,255,0.8); font-size: 14px; }
+.webinar-form input[type="text"], .webinar-form input[type="email"], .webinar-form select, .webinar-form textarea {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 6px;
+    color: var(--white);
+    font: inherit; font-size: 15px;
+    padding: 11px 12px;
+    width: 100%;
+}
+.webinar-form select option { color: var(--navy); }
+.webinar-form input:focus, .webinar-form select:focus, .webinar-form textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: transparent; }
+.webinar-form [aria-invalid="true"] { border-color: #e57373; }
+.wf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.webinar-form fieldset { border: 0; padding: 0; margin: 0; }
+.webinar-form legend { color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: 8px; }
+.webinar-form fieldset[aria-invalid="true"] legend { color: #e57373; }
+.wf-checks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+.webinar-form .wf-check { flex-direction: row; align-items: flex-start; gap: 10px; cursor: pointer; }
+.wf-check input { accent-color: var(--gold); width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; }
+.wf-consent { font-size: 13px !important; }
+.wf-consent a { color: var(--gold); }
+.wf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.webinar-form button[type="submit"] { align-self: flex-start; margin-top: 4px; }
+.wf-status { min-height: 1.2em; font-size: 14px !important; color: #e57373 !important; text-align: left !important; margin: 0 !important; }
+.webinar-closed { color: rgba(255,255,255,0.8) !important; text-align: left !important; }
+.webinar-closed a { color: var(--gold); }
+@media (max-width: 640px) {
+    .wf-row, .wf-checks { grid-template-columns: 1fr; }
+}
+</style>
+
+<script>
+const form = document.getElementById('webinarForm') as HTMLFormElement | null;
+if (form) {
+    const status = document.getElementById('webinarStatus')!;
+    const params = new URLSearchParams(location.search);
+    const source = params.get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : '');
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const val = (n: string) => (form.querySelector(`[name="${n}"]`) as HTMLInputElement).value;
+        const interests = [...form.querySelectorAll<HTMLInputElement>('input[name="interests"]:checked')].map((i) => i.value);
+
+        form.querySelectorAll('[aria-invalid]').forEach((el) => el.removeAttribute('aria-invalid'));
+        const required: (HTMLElement | null)[] = [];
+        for (const n of ['name', 'email', 'investorType', 'ticketSize', 'timeline']) {
+            const el = form.querySelector<HTMLInputElement>(`[name="${n}"]`)!;
+            if (!el.value.trim() || (n === 'email' && !el.checkValidity())) required.push(el);
+        }
+        if (!interests.length) required.push(form.querySelector('fieldset'));
+        const privacy = form.querySelector<HTMLInputElement>('input[name="privacy"]')!;
+        if (!privacy.checked) required.push(privacy);
+        if (required.length) {
+            required.forEach((el) => el?.setAttribute('aria-invalid', 'true'));
+            status.textContent = 'Please complete the required fields marked with *.';
+            (required[0] as HTMLElement | null)?.focus?.();
+            return;
+        }
+
+        const btn = form.querySelector('button[type="submit"]') as HTMLButtonElement;
+        const label = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = 'Sending…';
+        status.textContent = '';
+        try {
+            const res = await fetch('/api/webinar', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    name: val('name'),
+                    email: val('email'),
+                    organisation: val('organisation'),
+                    country: val('country'),
+                    investorType: val('investorType'),
+                    interests,
+                    ticketSize: val('ticketSize'),
+                    timeline: val('timeline'),
+                    topics: (form.querySelector('textarea[name="topics"]') as HTMLTextAreaElement).value,
+                    privacy: privacy.checked,
+                    marketing: (form.querySelector('input[name="marketing"]') as HTMLInputElement).checked,
+                    website: val('website'),
+                    turnstileToken: (form.querySelector('[name="cf-turnstile-response"]') as HTMLInputElement | null)?.value || '',
+                    source,
+                }),
+            });
+            const body = await res.json().catch(() => ({}));
+            if (res.ok) {
+                document.getElementById('webinarContent')!.style.display = 'none';
+                const done = document.getElementById('webinarSuccess')!;
+                done.style.display = 'flex';
+                if (body.registrationUrl) {
+                    document.getElementById('webinarSuccessText')!.textContent =
+                        'One last step: complete your registration on WebinarGeek to receive your access link.';
+                    const a = document.getElementById('webinarRegisterBtn') as HTMLAnchorElement;
+                    a.href = body.registrationUrl;
+                    a.style.display = 'inline-block';
+                }
+                done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                (window as unknown as { dataLayer?: unknown[] }).dataLayer?.push({ event: 'webinar_request' });
+                return;
+            }
+            status.textContent = body.error || 'Something went wrong. Please try again.';
+            (window as unknown as { turnstile?: { reset(): void } }).turnstile?.reset();
+        } catch {
+            status.textContent = 'Something went wrong. Please try again.';
+        }
+        btn.disabled = false;
+        btn.textContent = label;
+    });
+}
+</script>
+
+</BaseLayout>

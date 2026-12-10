@@ -17,6 +17,7 @@ export default defineConfig({
     sitemap({
       filter: (page) =>
         !page.includes('/deals') &&
+        !page.includes('/briefing-') &&
         !page.includes('/thank-you') &&
         !page.includes('/bedankt') &&
         !page.includes('/koszonjuk'),
