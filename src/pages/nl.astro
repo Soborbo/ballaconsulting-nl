@@ -42,6 +42,10 @@ const structuredData = [
     "publisher": {"@type": "Organization", "name": "Balla Consulting"}
   })
 ];
+
+// Prices are hidden until the client finalises them (client request, 2026-12-17).
+// Set to true to bring back the fee section, its nav link and the full FAQ answer.
+const SHOW_FEES = false;
 ---
 
 <BaseLayout
@@ -81,7 +85,7 @@ const structuredData = [
             <a href="#about">Over ons</a>
             <a href="#principles">Uitgangspunten</a>
             <a href="#services">Diensten</a>
-            <a href="#fees">Tarieven</a>
+            {SHOW_FEES && <a href="#fees">Tarieven</a>}
             <a href="/guide-nl">Gids</a>
             <a href="#private-list">Investeringsmogelijkheden</a>
             <a href="#contact">Contact</a>
@@ -288,6 +292,7 @@ const structuredData = [
 </section>
 
 <!-- ===== FEE STRUCTURE ===== -->
+{SHOW_FEES && (
 <section class="fees-section" id="fees">
     <div class="container">
         <h2 class="section-title">Transparantie staat centraal</h2>
@@ -390,6 +395,7 @@ const structuredData = [
         <p class="fees-footnote">Alle diensten starten na ondertekening van een opdrachtovereenkomst waarin de reikwijdte, vergoedingen en voorwaarden zijn vastgelegd.</p>
     </div>
 </section>
+)}
 
 <!-- ===== PRINCIPLES ===== -->
 <section class="principles-section" id="principles">
@@ -688,7 +694,9 @@ const structuredData = [
 
             <div class="faq-item">
                 <div class="faq-question">Hoe worden de diensten in rekening gebracht? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Bij aankopen rekenen wij een succesvergoeding van 2,5% van de aankoopprijs, uitsluitend verschuldigd bij succesvolle afronding. Juridische kosten (afzonderlijk gefactureerd door de advocaat), btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig) zijn niet inbegrepen. De oprichting van een vennootschap wordt uitgevoerd door onze partner-advocaat tegen een vaste prijs van &euro;1.200, die rechtstreeks factureert. Alle vergoedingen worden schriftelijk vastgelegd in een getekende opdrachtovereenkomst voordat het werk begint.</div></div>
+                {SHOW_FEES
+                  ? <div class="faq-answer"><div class="faq-answer-inner">Bij aankopen rekenen wij een succesvergoeding van 2,5% van de aankoopprijs, uitsluitend verschuldigd bij succesvolle afronding. Juridische kosten (afzonderlijk gefactureerd door de advocaat), btw, wettelijke notaris- en overheidskosten en beëdigde vertalingen van buitenlandse vennootschapsdocumenten (indien nodig) zijn niet inbegrepen. De oprichting van een vennootschap wordt uitgevoerd door onze partner-advocaat tegen een vaste prijs van &euro;1.200, die rechtstreeks factureert. Alle vergoedingen worden schriftelijk vastgelegd in een getekende opdrachtovereenkomst voordat het werk begint.</div></div>
+                  : <div class="faq-answer"><div class="faq-answer-inner">De vergoedingen hangen af van de omvang van de opdracht en worden schriftelijk vastgelegd in een getekende opdrachtovereenkomst voordat het werk begint. Neem contact op, dan stellen wij een voorstel op maat op.</div></div>}
             </div>
             <div class="faq-item">
                 <div class="faq-question">Waarom niet rechtstreeks naar de verkoper gaan? <span class="faq-toggle">+</span></div>
