@@ -39,6 +39,10 @@ const structuredData = [
     "publisher": {"@type": "Organization", "name": "Balla Consulting"}
   })
 ];
+
+// Prices are hidden until the client finalises them (client request, 2026-12-17).
+// Set to true to bring back the fee section, its nav link and the full FAQ answer.
+const SHOW_FEES = false;
 ---
 
 <BaseLayout
@@ -77,7 +81,7 @@ const structuredData = [
         <div class="nav-links" id="navLinks">
             <a href="#about">Rólunk</a>
             <a href="#services">Szolgáltatások</a>
-            <a href="#fees">Árak</a>
+            {SHOW_FEES && <a href="#fees">Árak</a>}
             <a href="#contact">Kapcsolat</a>
             <a href="#blog">Blog</a>
         </div>
@@ -250,6 +254,7 @@ const structuredData = [
 </section>
 
 <!-- ===== ÁRAK ===== -->
+{SHOW_FEES && (
 <section class="fees-section" id="fees">
     <div class="container">
         <h2 class="section-title">Átlátható Árazás</h2>
@@ -282,6 +287,7 @@ const structuredData = [
         </div>
     </div>
 </section>
+)}
 
 <!-- ===== HOOK A ===== -->
 <section class="hook-map-section" id="hook-bv">
@@ -382,7 +388,9 @@ const structuredData = [
             </div>
             <div class="faq-item">
                 <div class="faq-question">Milyen árazással dolgoznak? <span class="faq-toggle">+</span></div>
-                <div class="faq-answer"><div class="faq-answer-inner">Vállalati szolgáltatásainkat fix díjas csomagokban kínáljuk, amit megtalál az 'árak' menüpontban. A díjazást és a szolgáltatás pontos tartalmát minden esetben írásban, a munka megkezdése előtt rögzítjük.</div></div>
+                {SHOW_FEES
+                  ? <div class="faq-answer"><div class="faq-answer-inner">Vállalati szolgáltatásainkat fix díjas csomagokban kínáljuk, amit megtalál az 'árak' menüpontban. A díjazást és a szolgáltatás pontos tartalmát minden esetben írásban, a munka megkezdése előtt rögzítjük.</div></div>
+                  : <div class="faq-answer"><div class="faq-answer-inner">A díjazás a szolgáltatás tartalmától függ. A díjat és a szolgáltatás pontos tartalmát minden esetben írásban, a munka megkezdése előtt rögzítjük. Vegye fel velünk a kapcsolatot, és személyre szabott ajánlatot készítünk.</div></div>}
             </div>
             <div class="faq-item">
                 <div class="faq-question">Ha Hollandiában szeretnék letelepedni, segítenek-e a költözésben? <span class="faq-toggle">+</span></div>
